@@ -1,0 +1,8 @@
+python-dotenv
+langchain
+numpy
+pandas
+langchain_community
+langchain_groq
+streamlit
+pinecone

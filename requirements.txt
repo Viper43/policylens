@@ -1,10 +1,14 @@
-python-dotenv
-langchain
+# Search
+faiss-cpu
+sentence-transformers
+langchain-text-splitters
 numpy
-pandas
-langchain_community
-langchain_groq
-streamlit
-pinecone
 pypdf
-langchain_text_splitters
+# AI answers (Groq free plan)
+groq
+python-dotenv
+# Web service and web page
+fastapi
+uvicorn
+streamlit
+pypdfium2

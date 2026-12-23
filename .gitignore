@@ -206,3 +206,6 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# PolicyLens: the search index is rebuilt from the PDFs
+vector_db/

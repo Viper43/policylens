@@ -130,7 +130,25 @@ There are 90 questions: 60 the documents answer, 15 about insurance that they do
 
 **Question:** what would you do first to make this test more trustworthy?
 
-## 10. API, web page and demo mode
+## 10. Reading a customer's own policy
+
+**Code:** [`own_policy.py`](../policylens/own_policy.py)
+
+It follows the same path as before, but real policies needed five changes:
+
+- **More heading styles.** Policies use `SECTION D`, `C.4`, `4.2.1` and `Code- Excl01`. Text under a heading that isn't recognised is kept, never dropped.
+- **Headings travel with the text.** In a long list of exclusions, the second half no longer says "exclusions". Each piece therefore keeps the headings above it, and the AI sees them.
+- **Two kinds of search.** Searching by meaning missed "hearing aids" inside a list of 15 items. BM25 searches by exact words, and rare words count more. The two orders are combined by giving points for a high place in each.
+- **The schedule is always included.** A table of amounts doesn't read like a sentence, so search often missed the sum insured.
+- **Privacy.** The file stays in memory, the AI needs permission, and ID numbers are hidden before anything is sent.
+
+**What the measuring showed:** adding BM25 at first made search worse, because words like "cover" and "claim" are everywhere in a policy. Ignoring those words fixed it. The comparison was made on one set of questions and checked on another.
+
+**Try:** upload `demo/example_policy.pdf` and ask "Are hearing aids paid for?"
+
+**Question:** why must a refusal say "I can't find it", and not "you are not covered"?
+
+## 11. API, web page and demo mode
 
 **Code:** [`api.py`](../api.py) and [`app.py`](../app.py)
 

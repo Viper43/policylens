@@ -6,7 +6,7 @@ faiss-cpu
 sentence-transformers
 langchain-text-splitters
 numpy
-pypdf
+pypdf[crypto]
 # AI answers (Groq free plan)
 groq
 python-dotenv

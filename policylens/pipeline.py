@@ -77,7 +77,7 @@ class Source:
 @dataclass(frozen=True)
 class Result:
     question: str
-    status: str                  # answered, refused or section_only (demo mode)
+    status: str                  # answered, refused or section_only (no AI in use)
     answer: str
     reason: str = ""             # filled in for refusals
     best_score: float = 0.0
@@ -123,9 +123,11 @@ def check_answer(sentences: list[Sentence], hits: list[Hit], question: str = "")
         if not set(sentence.sources) <= set(range(1, len(hits) + 1)):
             return "names a source that was not found"
         # Every figure must be in a section that this very sentence points to, or in the question.
+        # A section's heading counts too: "24 month waiting period" can sit above a list on the next page.
         allowed = numbers_in(question)
         for number in sentence.sources:
-            allowed |= numbers_in(hits[number - 1].chunk.text)
+            chunk = hits[number - 1].chunk
+            allowed |= numbers_in(chunk.text) | numbers_in(chunk.title)
         # Only digits are checked in the answer, because "one of these" is not a figure.
         invented = numbers_in(sentence.text, words=False) - allowed
         if invented:
@@ -148,6 +150,9 @@ def tidy(question: str) -> str:
 
 
 class PolicyLens:
+    instructions = ANSWER_PROMPT
+    refusals = REFUSALS
+
     def __init__(self, settings: Settings = SETTINGS, llm=None, store=None, demo: bool | None = None):
         self.demo = demo_mode() if demo is None else demo
         self.settings = settings
@@ -177,7 +182,7 @@ class PolicyLens:
             return replace(base, status="section_only", answer=found.hits[0].chunk.text)
 
         reply = self.llm.ask_json(
-            ANSWER_PROMPT, self._prompt(question, found.hits), answer_schema(len(found.hits)))
+            self.instructions, self._prompt(question, found.hits), answer_schema(len(found.hits)))
         sentences = [
             Sentence(s["text"].translate(PLAIN).strip(),
                      tuple(sorted({LETTERS.index(letter) + 1 for letter in s["sources"]})))
@@ -191,9 +196,8 @@ class PolicyLens:
         return replace(base, status="answered", answer=" ".join(map(str, sentences)),
                        sources=as_sources(found.hits, used))
 
-    @staticmethod
-    def _refuse(base: Result, reason: str) -> Result:
-        return replace(base, reason=reason, answer=REFUSALS[reason])
+    def _refuse(self, base: Result, reason: str) -> Result:
+        return replace(base, reason=reason, answer=self.refusals[reason])
 
     @staticmethod
     def _prompt(question: str, hits: list[Hit]) -> str:

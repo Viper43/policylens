@@ -1,6 +1,6 @@
 # PolicyLens
 
-Ask a health insurance question in your own words. PolicyLens answers only from its documents, shows the page it used, and refuses when the answer isn't there.
+Ask a health insurance question in your own words. PolicyLens answers only from its documents, or from your own policy when you upload it. It shows the page it used, and refuses when the answer isn't there.
 
 > General information, not insurance advice. The "Sample Health Plan" in the documents is fictional.
 
@@ -24,7 +24,26 @@ question -> search -> close enough? -> AI answer -> source check -> answer with 
 4. **Answer:** `gpt-oss-20b` on Groq may use only those 4 sections. It must name a source for every sentence, or say that the sections don't answer the question.
 5. **Last check:** ordinary code confirms that every source was really found, and that every figure in the answer is in its source or in the question. If not, it refuses.
 
-## Results
+## Ask about your own policy
+
+On the web page, open **Ask about your own policy** and add your PDF. If the schedule (with your sum insured) and the policy wording are separate files, add both. To try it without a real policy, use the fictional [`demo/example_policy.pdf`](demo/example_policy.pdf).
+
+- **Your policy and the general guides are never mixed.** You choose which one answers.
+- **Locked PDFs** work with their password.
+- **The file stays in memory** while the page is open and is not saved.
+- **The AI is off until you tick the box.** Then the parts of your policy that fit the question go to Groq, an online AI service. Phone numbers, email addresses and ID numbers are hidden first. **Names, addresses and health details can remain.** Without the tick you see the closest parts of your policy, which is not an answer.
+
+Measured on the fictional policy, without the AI ([full report](eval/results/own_policy.md)):
+
+| What | Questions used while building | Held-back questions |
+|---|---|---|
+| Right section among those the AI would read (up to 14) | 20 of 20 | 15 of 16 |
+| Right section first | 11 of 20 | 11 of 16 |
+| Off-topic questions refused | 4 of 4 | 3 of 3 |
+
+**Not measured yet:** the AI's answers about a policy, because the free limit ran out. `python eval/check_own_policy.py --ai` does that. The feature has also not been tried on a real insurer's policy, so check every answer against the page it shows. Scanned policies don't work.
+
+## Results for the general guides
 
 Measured on 24 December 2026 with 90 questions: 60 that the documents answer, 15 about insurance that they don't, and 15 off-topic. Settings were chosen on one half. The scores below are for the other half, which was held back.
 
@@ -96,13 +115,16 @@ For other programs there is a web service. Start it, then open http://localhost:
 .venv\Scripts\python -m pip install -r requirements-dev.txt
 .venv\Scripts\python -m pytest
 .venv\Scripts\python eval/compare_splitting.py
+.venv\Scripts\python eval/check_own_policy.py
 ```
 
-These need no key. `eval/judge_answers.py` and `eval/compare_retrieval.py` call the AI. They save every reply, so if the free limit runs out you can run them again later and they carry on.
+These need no key. `eval/judge_answers.py`, `eval/compare_retrieval.py` and `eval/check_own_policy.py --ai` call the AI. They save every reply, so if the free limit runs out you can run them again later and they carry on.
 
 ## Put it online
 
 Host it in demo mode, **without a key**. A public page that holds your key lets anyone use up your free limit.
+
+On a public page, an uploaded policy goes to the server that hosts it. For a real policy, run PolicyLens on your own computer.
 
 On Streamlit Community Cloud: push the project to GitHub, create an app from the repository with `app.py` as the main file and Python 3.13, and add no secrets. `requirements.txt` already picks the small CPU version of PyTorch. These steps have not been tried yet, so check that the app fits in the free plan's memory.
 
@@ -110,13 +132,14 @@ On Streamlit Community Cloud: push the project to GitHub, create an app from the
 
 - Two of the nine PDFs came with the project. Seven were written for it with an AI assistant, using the IRDAI health insurance circular of 29 May 2024 and other public pages. Each of the seven lists its sources at the end. Some facts come from articles about the rules, not from the rules themselves.
 - `05_Policy_Terms_and_Conditions.pdf` describes a **fictional** plan, so that there are exact limits and waiting periods to ask about.
-- To change one of the seven, edit it in `data/sources/` and run `python scripts/make_pdfs.py`. To add your own, put a PDF in `data/`. The index rebuilds itself the next time the app starts. Scanned PDFs don't work, because they hold pictures and not text.
+- To change one of the seven, edit it in `data/sources/` and run `python scripts/make_pdfs.py`. The index rebuilds itself the next time the app starts.
+- Don't put your own policy in `data/`. That folder is public on GitHub, and its splitter only knows headings like `1. Title`. Use the upload on the web page.
 
 ## Where things are
 
 | Path | What is there |
 |---|---|
-| `policylens/` | The app: loading, splitting, search, answers and checks. `config.py` has every setting |
+| `policylens/` | The app: loading, splitting, search, answers and checks. `config.py` has the settings, and `own_policy.py` handles uploaded policies |
 | `app.py`, `api.py` | The web page and the web service |
 | `data/` | The PDFs, with the text of the seven in `data/sources/` |
 | `eval/` | Test questions, measuring scripts and results |

@@ -31,14 +31,17 @@ def clean(text: str) -> str:
 
 
 def load_pdf(path: Path) -> Document:
-    pages = [clean(page.extract_text() or "") for page in PdfReader(path).pages]
+    return join_pages(path.name, [clean(page.extract_text() or "") for page in PdfReader(path).pages])
+
+
+def join_pages(name: str, pages: list[str]) -> Document:
     if sum(map(len, pages)) < MIN_CHARS_PER_PAGE * max(len(pages), 1):
-        raise ScannedPDFError(f"{path.name} looks scanned: it has almost no readable text.")
+        raise ScannedPDFError(f"{name} looks scanned: it has almost no readable text.")
     starts, position = [], 0
     for page in pages:
         starts.append(position)
         position += len(page) + 1  # +1 for the line break that joins pages
-    return Document(path.name, "\n".join(pages), tuple(starts))
+    return Document(name, "\n".join(pages), tuple(starts))
 
 
 def load_folder(folder: Path) -> tuple[list[Document], list[str]]:

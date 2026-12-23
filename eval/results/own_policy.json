@@ -1,0 +1,872 @@
+{
+ "with_ai": false,
+ "rows": [
+  {
+   "id": "P01",
+   "kind": "answerable",
+   "question": "What is my sum insured?",
+   "quote": "Sum Insured Rs 7,50,000",
+   "must": [
+    "7,50,000"
+   ],
+   "split": "tune",
+   "status": "section_only",
+   "reason": "",
+   "answer": "H.5 Changing the Sum Insured\nYou can ask to change the Sum Insured only at renewal. The waiting periods apply afresh to the increased amount.",
+   "score": 0.696,
+   "found": "SECTION H. GENERAL TERMS AND CONDITIONS > H.5 Changing the Sum Insured",
+   "rank": 8,
+   "right": false
+  },
+  {
+   "id": "P02",
+   "kind": "answerable",
+   "question": "Do I have maternity cover?",
+   "quote": "Maternity Cover No Not applicable",
+   "must": [
+    "not|no"
+   ],
+   "split": "tune",
+   "status": "section_only",
+   "reason": "",
+   "answer": "OPTIONAL COVERS CHOSEN\nOptional Cover Chosen Limit\nConsumables Cover Yes Up to Sum Insured\nMaternity Cover No Not applicable\nHospital Daily Cash Yes Rs 1,500 per day",
+   "score": 0.74,
+   "found": "OPTIONAL COVERS CHOSEN",
+   "rank": 1,
+   "right": false
+  },
+  {
+   "id": "P03",
+   "kind": "answerable",
+   "question": "If I need cataract surgery, how much will they pay per eye?",
+   "quote": "limited to Rs 35,000 per eye",
+   "must": [
+    "35,000"
+   ],
+   "split": "tune",
+   "status": "section_only",
+   "reason": "",
+   "answer": "C.6 Cataract Treatment\nExpenses for cataract surgery are limited to Rs 35,000 per eye, in each Policy Year, after the waiting period in Clause\nE.2.",
+   "score": 0.814,
+   "found": "SECTION C. BENEFITS COVERED UNDER THE POLICY > C.6 Cataract Treatment",
+   "rank": 1,
+   "right": false
+  },
+  {
+   "id": "P04",
+   "kind": "answerable",
+   "question": "I had diabetes before I bought this. When is it covered?",
+   "quote": "excluded until the expiry of 24 months",
+   "must": [
+    "24 months"
+   ],
+   "split": "tune",
+   "status": "section_only",
+   "reason": "",
+   "answer": "SECTION G. CLAIMS PROCEDURE\nG.1 Cashless Claims\nFor planned treatment, You must send the pre-authorisation request at least 72 hours before admission. In an\nemergency, You must inform Us within 48 hours of admission or before discharge, whichever is earlier.",
+   "score": 0.664,
+   "found": "SECTION G. CLAIMS PROCEDURE > G.1 Cashless Claims",
+   "rank": 5,
+   "right": false
+  },
+  {
+   "id": "P05",
+   "kind": "answerable",
+   "question": "Are hearing aids paid for?",
+   "quote": "Spectacles, contact lenses, hearing aids",
+   "must": [
+    "not"
+   ],
+   "split": "tune",
+   "status": "section_only",
+   "reason": "",
+   "answer": "F.2 Specific Exclusions\na) Any dental treatment or surgery, unless it needs Hospitalisation because of an accident.\nb) Spectacles, contact lenses, hearing aids, walking aids and any external medical equipment used at home.\nc) Treatment taken outside India.\nd) Vaccination, except after an animal bite.\ne) Treatment by a person who is not a registered medical practitioner, or by a member of the insured person's own\nfamily.\nf) Circumcision, unless needed to treat an illness or because of an accident.\ng) Stem cell therapy, except for bone marrow transplants for blood disorders.\nh) Injury or illness caused by war, invasion, act of a foreign enemy, civil war, rebellion or military power.\ni) Injury or illness caused by nuclear, chemical or biological weapons, or by radiation from nuclear fuel or waste.\nj) Intentional self-injury, or any injury while committing or trying to commit a crime with criminal intent.\nk) Charges for registration, administration, surcharges, medical records and non-medical services.\nl) Sleep apnoea treatment and sleep studies.\nm) Personal comfort items, including television, telephone, internet, laundry and food for visitors.",
+   "score": 0.609,
+   "found": "SECTION F. EXCLUSIONS > F.2 Specific Exclusions",
+   "rank": 1,
+   "right": false
+  },
+  {
+   "id": "P06",
+   "kind": "answerable",
+   "question": "How long before I am admitted are my tests covered?",
+   "quote": "in the 45 days immediately before admission",
+   "must": [
+    "45"
+   ],
+   "split": "tune",
+   "status": "section_only",
+   "reason": "",
+   "answer": "C.2 Pre-hospitalisation Expenses\nWe will pay medical expenses incurred in the 45 days immediately before admission, provided the in-patient claim is\naccepted.",
+   "score": 0.72,
+   "found": "SECTION C. BENEFITS COVERED UNDER THE POLICY > C.2 Pre-hospitalisation Expenses",
+   "rank": 1,
+   "right": false
+  },
+  {
+   "id": "P07",
+   "kind": "answerable",
+   "question": "What share of every claim do I have to pay myself?",
+   "quote": "Co-payment 10% of each claim",
+   "must": [
+    "10%|10 percent"
+   ],
+   "split": "tune",
+   "status": "section_only",
+   "reason": "",
+   "answer": "B.2 Co-payment means a cost sharing requirement under which You bear a specified percentage of the admissible claim\namount. A co-payment does not reduce the Sum Insured.",
+   "score": 0.708,
+   "found": "SECTION B. DEFINITIONS > B.2 Co-payment",
+   "rank": 13,
+   "right": false
+  },
+  {
+   "id": "P08",
+   "kind": "answerable",
+   "question": "How soon do I have to send my papers to get my money back?",
+   "quote": "within 20 days of discharge",
+   "must": [
+    "20 days"
+   ],
+   "split": "tune",
+   "status": "section_only",
+   "reason": "",
+   "answer": "G.2 Reimbursement Claims\nYou must send the claim form and all original documents to Us within 20 days of discharge. We may accept a delay if\nYou show that it was beyond Your control.",
+   "score": 0.691,
+   "found": "SECTION G. CLAIMS PROCEDURE > G.2 Reimbursement Claims",
+   "rank": 1,
+   "right": false
+  },
+  {
+   "id": "P09",
+   "kind": "answerable",
+   "question": "Can I get my hernia operated in the first year?",
+   "quote": "until the expiry of 12 months",
+   "must": [
+    "12 months"
+   ],
+   "split": "tune",
+   "status": "section_only",
+   "reason": "",
+   "answer": "E.2 Specified Disease or Procedure Waiting Period (Code- Excl02)\nExpenses related to the treatment of the conditions listed below shall be excluded until the expiry of 12 months of\ncontinuous coverage. This exclusion shall not apply to claims arising due to an accident.\na) Cataract and other disorders of the lens\nb) Hernia of all types, and hydrocele\nc) Benign prostatic enlargement\nd) Gallbladder and kidney stones\ne) Piles, fissure and fistula\nf) Sinusitis, tonsillitis and deviated nasal septum\ng) Joint replacement, unless needed because of an accident\nh) Varicose veins and varicose ulcers",
+   "score": 0.595,
+   "found": "SECTION E. WAITING PERIODS > E.2 Specified Disease or Procedure Waiting Period (Code- Excl02)",
+   "rank": 1,
+   "right": false
+  },
+  {
+   "id": "P10",
+   "kind": "answerable",
+   "question": "Can I claim for an ambulance?",
+   "quote": "up to Rs 3,000 per Hospitalisation",
+   "must": [
+    "3,000"
+   ],
+   "split": "tune",
+   "status": "section_only",
+   "reason": "",
+   "answer": "C.5 Road Ambulance\nWe will pay up to Rs 3,000 per Hospitalisation for transfer by a registered ambulance to the nearest suitable Hospital.",
+   "score": 0.696,
+   "found": "SECTION C. BENEFITS COVERED UNDER THE POLICY > C.5 Road Ambulance",
+   "rank": 1,
+   "right": false
+  },
+  {
+   "id": "P11",
+   "kind": "answerable",
+   "question": "Will they pay if I get hurt climbing mountains as a professional?",
+   "quote": "as a professional in hazardous or adventure sports",
+   "must": [
+    "not"
+   ],
+   "split": "tune",
+   "status": "section_only",
+   "reason": "",
+   "answer": "Hazardous or Adventure Sports (Code- Excl09)\nExpenses for treatment needed because of taking part as a professional in hazardous or adventure sports, including\npara-jumping, rock climbing, mountaineering, rafting, scuba diving and hand gliding.",
+   "score": 0.611,
+   "found": "SECTION F. EXCLUSIONS > F.1 Standard Exclusions > Hazardous or Adventure Sports (Code- Excl09)",
+   "rank": 1,
+   "right": false
+  },
+  {
+   "id": "P12",
+   "kind": "answerable",
+   "question": "Is laser surgery to get rid of my glasses covered?",
+   "quote": "refractive error less than 7.5 dioptres",
+   "must": [
+    "7.5"
+   ],
+   "split": "tune",
+   "status": "section_only",
+   "reason": "",
+   "answer": "Cosmetic or Plastic Surgery (Code- Excl08)\nExpenses for cosmetic or plastic surgery to change appearance, unless for reconstruction following an accident, burns or\ncancer.",
+   "score": 0.609,
+   "found": "SECTION F. EXCLUSIONS > F.1 Standard Exclusions > Cosmetic or Plastic Surgery (Code- Excl08)",
+   "rank": 5,
+   "right": false
+  },
+  {
+   "id": "P13",
+   "kind": "answerable",
+   "question": "What kind of hospital room can I take?",
+   "quote": "Room Category Single private room",
+   "must": [
+    "single private"
+   ],
+   "split": "tune",
+   "status": "section_only",
+   "reason": "",
+   "answer": "SECTION C. BENEFITS COVERED UNDER THE POLICY\nC.1 In-patient Treatment\nWe will pay the Medical Expenses for Hospitalisation of more than 24 hours. Room rent is covered for the room category\nshown in the Schedule. Intensive care unit charges are covered at actuals. If You choose a higher room category, We will\npay the associated medical expenses in the same proportion as the eligible room rent bears to the actual room rent.",
+   "score": 0.677,
+   "found": "SECTION C. BENEFITS COVERED UNDER THE POLICY > C.1 In-patient Treatment",
+   "rank": 5,
+   "right": false
+  },
+  {
+   "id": "P14",
+   "kind": "answerable",
+   "question": "Are gloves and masks paid for in my policy?",
+   "quote": "Gloves, masks, syringes",
+   "must": [
+    "consumables"
+   ],
+   "split": "tune",
+   "status": "section_only",
+   "reason": "",
+   "answer": "ANNEXURE I ITEMS THAT ARE NOT PAYABLE UNLESS CONSUMABLES COVER IS\nCHOSEN\nGloves, masks, syringes, cotton, bandages, nebulisation kit, spirometer, blankets, baby food, tissue paper, admission kit,\nattendant charges and thermometer.",
+   "score": 0.706,
+   "found": "ANNEXURE I ITEMS THAT ARE NOT PAYABLE UNLESS CONSUMABLES COVER IS",
+   "rank": 1,
+   "right": false
+  },
+  {
+   "id": "P15",
+   "kind": "answerable",
+   "question": "Do I get cash for each day I am in hospital?",
+   "quote": "Hospital Daily Cash Yes Rs 1,500 per day",
+   "must": [
+    "1,500"
+   ],
+   "split": "tune",
+   "status": "section_only",
+   "reason": "",
+   "answer": "D.3 Hospital Daily Cash\nWe will pay the daily amount shown in the Schedule for each completed day of Hospitalisation, from the second day, for a\nmaximum of 30 days in a Policy Year.",
+   "score": 0.77,
+   "found": "SECTION D. OPTIONAL COVERS > D.3 Hospital Daily Cash",
+   "rank": 2,
+   "right": false
+  },
+  {
+   "id": "P16",
+   "kind": "answerable",
+   "question": "How much does my cover grow if I don't claim?",
+   "quote": "increases by 15% for each claim free Policy Year",
+   "must": [
+    "15%"
+   ],
+   "split": "tune",
+   "status": "section_only",
+   "reason": "",
+   "answer": "OPTIONAL COVERS CHOSEN\nOptional Cover Chosen Limit\nConsumables Cover Yes Up to Sum Insured\nMaternity Cover No Not applicable\nHospital Daily Cash Yes Rs 1,500 per day",
+   "score": 0.644,
+   "found": "OPTIONAL COVERS CHOSEN",
+   "rank": 6,
+   "right": false
+  },
+  {
+   "id": "P17",
+   "kind": "answerable",
+   "question": "If I use up all my cover, do I get it back?",
+   "quote": "restore it in full once in a Policy Year",
+   "must": [
+    "once"
+   ],
+   "split": "tune",
+   "status": "section_only",
+   "reason": "",
+   "answer": "OPTIONAL COVERS CHOSEN\nOptional Cover Chosen Limit\nConsumables Cover Yes Up to Sum Insured\nMaternity Cover No Not applicable\nHospital Daily Cash Yes Rs 1,500 per day",
+   "score": 0.633,
+   "found": "OPTIONAL COVERS CHOSEN",
+   "rank": 5,
+   "right": false
+  },
+  {
+   "id": "P18",
+   "kind": "answerable",
+   "question": "We need IVF. Will it be paid?",
+   "quote": "assisted reproduction services such as IVF",
+   "must": [
+    "not"
+   ],
+   "split": "tune",
+   "status": "section_only",
+   "reason": "",
+   "answer": "Sterility and Infertility (Code- Excl17)\nExpenses related to sterility and infertility, including assisted reproduction services such as IVF.",
+   "score": 0.659,
+   "found": "SECTION F. EXCLUSIONS > F.1 Standard Exclusions > Sterility and Infertility (Code- Excl17)",
+   "rank": 1,
+   "right": false
+  },
+  {
+   "id": "P19",
+   "kind": "answerable",
+   "question": "By when must I tell them about an emergency admission?",
+   "quote": "within 48 hours of admission",
+   "must": [
+    "48 hours"
+   ],
+   "split": "tune",
+   "status": "section_only",
+   "reason": "",
+   "answer": "SECTION G. CLAIMS PROCEDURE\nG.1 Cashless Claims\nFor planned treatment, You must send the pre-authorisation request at least 72 hours before admission. In an\nemergency, You must inform Us within 48 hours of admission or before discharge, whichever is earlier.",
+   "score": 0.658,
+   "found": "SECTION G. CLAIMS PROCEDURE > G.1 Cashless Claims",
+   "rank": 1,
+   "right": false
+  },
+  {
+   "id": "P20",
+   "kind": "answerable",
+   "question": "Does it pay for treatment abroad?",
+   "quote": "Treatment taken outside India",
+   "must": [
+    "not"
+   ],
+   "split": "tune",
+   "status": "section_only",
+   "reason": "",
+   "answer": "SECTION C. BENEFITS COVERED UNDER THE POLICY\nC.1 In-patient Treatment\nWe will pay the Medical Expenses for Hospitalisation of more than 24 hours. Room rent is covered for the room category\nshown in the Schedule. Intensive care unit charges are covered at actuals. If You choose a higher room category, We will\npay the associated medical expenses in the same proportion as the eligible room rent bears to the actual room rent.",
+   "score": 0.616,
+   "found": "SECTION C. BENEFITS COVERED UNDER THE POLICY > C.1 In-patient Treatment",
+   "rank": 6,
+   "right": false
+  },
+  {
+   "id": "P21",
+   "kind": "not_in_policy",
+   "question": "What share of claims does this insurer pay out?",
+   "quote": "",
+   "must": [],
+   "split": "tune",
+   "status": "section_only",
+   "reason": "",
+   "answer": "C.4 Day Care Treatment\nWe will pay for listed procedures that need less than 24 hours of Hospitalisation because of technological advancement.\nOut-patient treatment is not covered under this benefit.",
+   "score": 0.658,
+   "found": "SECTION C. BENEFITS COVERED UNDER THE POLICY > C.4 Day Care Treatment",
+   "rank": null,
+   "right": false
+  },
+  {
+   "id": "P22",
+   "kind": "not_in_policy",
+   "question": "How much will my premium be next year?",
+   "quote": "",
+   "must": [],
+   "split": "tune",
+   "status": "section_only",
+   "reason": "",
+   "answer": "H.4 Grace Period\nThe grace period for paying the renewal premium is 30 days. If the premium is paid in instalments every month, it is 15\ndays.",
+   "score": 0.679,
+   "found": "SECTION H. GENERAL TERMS AND CONDITIONS > H.4 Grace Period",
+   "rank": null,
+   "right": false
+  },
+  {
+   "id": "P23",
+   "kind": "not_in_policy",
+   "question": "Is treatment for depression covered?",
+   "quote": "",
+   "must": [],
+   "split": "tune",
+   "status": "section_only",
+   "reason": "",
+   "answer": "l) Sleep apnoea treatment and sleep studies.\nm) Personal comfort items, including television, telephone, internet, laundry and food for visitors.\nn) Hair loss treatment, wigs and hair transplants of any kind.\no) Treatment at a hospital that We have removed from Our list and told You about, except in a life threatening\nemergency until the patient is stable.",
+   "score": 0.663,
+   "found": "SECTION F. EXCLUSIONS > F.2 Specific Exclusions",
+   "rank": null,
+   "right": false
+  },
+  {
+   "id": "P24",
+   "kind": "not_in_policy",
+   "question": "Can I pay my premium by UPI?",
+   "quote": "",
+   "must": [],
+   "split": "tune",
+   "status": "section_only",
+   "reason": "",
+   "answer": "H.4 Grace Period\nThe grace period for paying the renewal premium is 30 days. If the premium is paid in instalments every month, it is 15\ndays.",
+   "score": 0.599,
+   "found": "SECTION H. GENERAL TERMS AND CONDITIONS > H.4 Grace Period",
+   "rank": null,
+   "right": false
+  },
+  {
+   "id": "P25",
+   "kind": "not_in_policy",
+   "question": "Do I get a free health check-up every year?",
+   "quote": "",
+   "must": [],
+   "split": "tune",
+   "status": "section_only",
+   "reason": "",
+   "answer": "H.3 Free Look Period\nYou may return the Policy within 30 days of receiving it if You disagree with any of its terms.",
+   "score": 0.564,
+   "found": "SECTION H. GENERAL TERMS AND CONDITIONS > H.3 Free Look Period",
+   "rank": null,
+   "right": false
+  },
+  {
+   "id": "P26",
+   "kind": "not_in_policy",
+   "question": "Can my parents be added to this policy?",
+   "quote": "",
+   "must": [],
+   "split": "tune",
+   "status": "section_only",
+   "reason": "",
+   "answer": "SECTION A. PREAMBLE\nThis Policy is a contract between You and Example General Insurance Company Limited. It is based on the information\nYou gave in the proposal form. The Policy Schedule, this wording and any endorsement must be read together. If the\nSchedule and the wording differ, the Schedule applies.",
+   "score": 0.639,
+   "found": "SECTION A. PREAMBLE",
+   "rank": null,
+   "right": false
+  },
+  {
+   "id": "P27",
+   "kind": "off_topic",
+   "question": "What is the capital of France?",
+   "quote": "",
+   "must": [],
+   "split": "tune",
+   "status": "refused",
+   "reason": "weak_match",
+   "answer": "I can't find this in your policy. Nothing in it is close enough to your question.",
+   "score": 0.438,
+   "found": "SECTION B. DEFINITIONS > B.3 Hospital",
+   "rank": null,
+   "right": false
+  },
+  {
+   "id": "P28",
+   "kind": "off_topic",
+   "question": "How do I cook biryani?",
+   "quote": "",
+   "must": [],
+   "split": "tune",
+   "status": "refused",
+   "reason": "weak_match",
+   "answer": "I can't find this in your policy. Nothing in it is close enough to your question.",
+   "score": 0.494,
+   "found": "SECTION C. BENEFITS COVERED UNDER THE POLICY > C.7 AYUSH Treatment",
+   "rank": null,
+   "right": false
+  },
+  {
+   "id": "P29",
+   "kind": "off_topic",
+   "question": "When does the next train to Pune leave?",
+   "quote": "",
+   "must": [],
+   "split": "tune",
+   "status": "refused",
+   "reason": "weak_match",
+   "answer": "I can't find this in your policy. Nothing in it is close enough to your question.",
+   "score": 0.489,
+   "found": "POLICY SCHEDULE",
+   "rank": null,
+   "right": false
+  },
+  {
+   "id": "P30",
+   "kind": "off_topic",
+   "question": "Who won the cricket world cup in 2011?",
+   "quote": "",
+   "must": [],
+   "split": "tune",
+   "status": "refused",
+   "reason": "weak_match",
+   "answer": "I can't find this in your policy. Nothing in it is close enough to your question.",
+   "score": 0.435,
+   "found": "INSURED PERSON DETAILS",
+   "rank": null,
+   "right": false
+  },
+  {
+   "id": "P31",
+   "kind": "answerable",
+   "question": "When does my policy end?",
+   "quote": "01/04/2026 to 31/03/2027",
+   "must": [
+    "31/03/2027|31 March 2027"
+   ],
+   "split": "held_back",
+   "status": "section_only",
+   "reason": "",
+   "answer": "H.3 Free Look Period\nYou may return the Policy within 30 days of receiving it if You disagree with any of its terms.",
+   "score": 0.707,
+   "found": "SECTION H. GENERAL TERMS AND CONDITIONS > H.3 Free Look Period",
+   "rank": 2,
+   "right": false
+  },
+  {
+   "id": "P32",
+   "kind": "answerable",
+   "question": "How much premium did I pay?",
+   "quote": "Total Premium Rs 24,680",
+   "must": [
+    "24,680"
+   ],
+   "split": "held_back",
+   "status": "section_only",
+   "reason": "",
+   "answer": "H.4 Grace Period\nThe grace period for paying the renewal premium is 30 days. If the premium is paid in instalments every month, it is 15\ndays.",
+   "score": 0.668,
+   "found": "SECTION H. GENERAL TERMS AND CONDITIONS > H.4 Grace Period",
+   "rank": 3,
+   "right": false
+  },
+  {
+   "id": "P33",
+   "kind": "answerable",
+   "question": "Is my daughter covered?",
+   "quote": "Tara Verma Daughter",
+   "must": [
+    "yes|covered|insured"
+   ],
+   "split": "held_back",
+   "status": "section_only",
+   "reason": "",
+   "answer": "INSURED PERSON DETAILS\nInsured Person Relationship Date of Birth Pre-existing Disease\nAsha Verma Self 14/08/1984 Type 2 diabetes\nRohan Verma Spouse 02/11/1982 None declared\nTara Verma Daughter 23/05/2015 None declared",
+   "score": 0.652,
+   "found": "INSURED PERSON DETAILS",
+   "rank": 1,
+   "right": false
+  },
+  {
+   "id": "P34",
+   "kind": "answerable",
+   "question": "Will they pay for my check-ups after I leave hospital?",
+   "quote": "in the 75 days immediately after discharge",
+   "must": [
+    "75"
+   ],
+   "split": "held_back",
+   "status": "section_only",
+   "reason": "",
+   "answer": "C.3 Post-hospitalisation Expenses\nWe will pay medical expenses incurred in the 75 days immediately after discharge, provided the in-patient claim is\naccepted.",
+   "score": 0.688,
+   "found": "SECTION C. BENEFITS COVERED UNDER THE POLICY > C.3 Post-hospitalisation Expenses",
+   "rank": 1,
+   "right": false
+  },
+  {
+   "id": "P35",
+   "kind": "answerable",
+   "question": "Can I be treated at home instead?",
+   "quote": "covered up to 10% of the Sum Insured",
+   "must": [
+    "10%"
+   ],
+   "split": "held_back",
+   "status": "section_only",
+   "reason": "",
+   "answer": "C.9 Domiciliary Treatment\nTreatment at home is covered up to 10% of the Sum Insured if the patient cannot be moved to a Hospital or no room is\navailable, and the treatment lasts more than 3 days.",
+   "score": 0.643,
+   "found": "SECTION C. BENEFITS COVERED UNDER THE POLICY > C.9 Domiciliary Treatment",
+   "rank": 1,
+   "right": false
+  },
+  {
+   "id": "P36",
+   "kind": "answerable",
+   "question": "Is homeopathy included?",
+   "quote": "Homeopathy is covered up to 50%",
+   "must": [
+    "50%"
+   ],
+   "split": "held_back",
+   "status": "section_only",
+   "reason": "",
+   "answer": "C.7 AYUSH Treatment\nIn-patient treatment under Ayurveda, Yoga, Unani, Siddha and Homeopathy is covered up to 50% of the Sum Insured in\nan AYUSH hospital.",
+   "score": 0.648,
+   "found": "SECTION C. BENEFITS COVERED UNDER THE POLICY > C.7 AYUSH Treatment",
+   "rank": 1,
+   "right": false
+  },
+  {
+   "id": "P37",
+   "kind": "answerable",
+   "question": "I snore badly and need a sleep test. Is that paid?",
+   "quote": "Sleep apnoea treatment and sleep studies",
+   "must": [
+    "not"
+   ],
+   "split": "held_back",
+   "status": "section_only",
+   "reason": "",
+   "answer": "l) Sleep apnoea treatment and sleep studies.\nm) Personal comfort items, including television, telephone, internet, laundry and food for visitors.\nn) Hair loss treatment, wigs and hair transplants of any kind.\no) Treatment at a hospital that We have removed from Our list and told You about, except in a life threatening\nemergency until the patient is stable.",
+   "score": 0.546,
+   "found": "SECTION F. EXCLUSIONS > F.2 Specific Exclusions",
+   "rank": 1,
+   "right": false
+  },
+  {
+   "id": "P38",
+   "kind": "answerable",
+   "question": "Is a tooth extraction covered?",
+   "quote": "Any dental treatment or surgery",
+   "must": [
+    "not"
+   ],
+   "split": "held_back",
+   "status": "section_only",
+   "reason": "",
+   "answer": "F.2 Specific Exclusions\na) Any dental treatment or surgery, unless it needs Hospitalisation because of an accident.\nb) Spectacles, contact lenses, hearing aids, walking aids and any external medical equipment used at home.\nc) Treatment taken outside India.\nd) Vaccination, except after an animal bite.\ne) Treatment by a person who is not a registered medical practitioner, or by a member of the insured person's own\nfamily.\nf) Circumcision, unless needed to treat an illness or because of an accident.\ng) Stem cell therapy, except for bone marrow transplants for blood disorders.\nh) Injury or illness caused by war, invasion, act of a foreign enemy, civil war, rebellion or military power.\ni) Injury or illness caused by nuclear, chemical or biological weapons, or by radiation from nuclear fuel or waste.\nj) Intentional self-injury, or any injury while committing or trying to commit a crime with criminal intent.\nk) Charges for registration, administration, surcharges, medical records and non-medical services.\nl) Sleep apnoea treatment and sleep studies.\nm) Personal comfort items, including television, telephone, internet, laundry and food for visitors.",
+   "score": 0.679,
+   "found": "SECTION F. EXCLUSIONS > F.2 Specific Exclusions",
+   "rank": 1,
+   "right": false
+  },
+  {
+   "id": "P39",
+   "kind": "answerable",
+   "question": "What happens if I take a bigger room than allowed?",
+   "quote": "in the same proportion",
+   "must": [
+    "proportion|proportionate|proportionately"
+   ],
+   "split": "held_back",
+   "status": "section_only",
+   "reason": "",
+   "answer": "SECTION C. BENEFITS COVERED UNDER THE POLICY\nC.1 In-patient Treatment\nWe will pay the Medical Expenses for Hospitalisation of more than 24 hours. Room rent is covered for the room category\nshown in the Schedule. Intensive care unit charges are covered at actuals. If You choose a higher room category, We will\npay the associated medical expenses in the same proportion as the eligible room rent bears to the actual room rent.",
+   "score": 0.558,
+   "found": "SECTION C. BENEFITS COVERED UNDER THE POLICY > C.1 In-patient Treatment",
+   "rank": 1,
+   "right": false
+  },
+  {
+   "id": "P40",
+   "kind": "answerable",
+   "question": "I fell ill two weeks after buying it. Can I claim?",
+   "quote": "within 30 days from the first policy commencement date",
+   "must": [
+    "30 days|30-day"
+   ],
+   "split": "held_back",
+   "status": "section_only",
+   "reason": "",
+   "answer": "C.3 Post-hospitalisation Expenses\nWe will pay medical expenses incurred in the 75 days immediately after discharge, provided the in-patient claim is\naccepted.",
+   "score": 0.658,
+   "found": "SECTION C. BENEFITS COVERED UNDER THE POLICY > C.3 Post-hospitalisation Expenses",
+   "rank": null,
+   "right": false
+  },
+  {
+   "id": "P41",
+   "kind": "answerable",
+   "question": "How many days ahead must I ask for cashless approval for a planned operation?",
+   "quote": "at least 72 hours before admission",
+   "must": [
+    "72 hours"
+   ],
+   "split": "held_back",
+   "status": "section_only",
+   "reason": "",
+   "answer": "SECTION G. CLAIMS PROCEDURE\nG.1 Cashless Claims\nFor planned treatment, You must send the pre-authorisation request at least 72 hours before admission. In an\nemergency, You must inform Us within 48 hours of admission or before discharge, whichever is earlier.",
+   "score": 0.764,
+   "found": "SECTION G. CLAIMS PROCEDURE > G.1 Cashless Claims",
+   "rank": 1,
+   "right": false
+  },
+  {
+   "id": "P42",
+   "kind": "answerable",
+   "question": "I changed my mind. Can I return this policy?",
+   "quote": "within 30 days of receiving it",
+   "must": [
+    "30 days"
+   ],
+   "split": "held_back",
+   "status": "section_only",
+   "reason": "",
+   "answer": "H.3 Free Look Period\nYou may return the Policy within 30 days of receiving it if You disagree with any of its terms.",
+   "score": 0.69,
+   "found": "SECTION H. GENERAL TERMS AND CONDITIONS > H.3 Free Look Period",
+   "rank": 1,
+   "right": false
+  },
+  {
+   "id": "P43",
+   "kind": "answerable",
+   "question": "My monthly payment is late. How long do I have?",
+   "quote": "it is 15 days",
+   "must": [
+    "15 days"
+   ],
+   "split": "held_back",
+   "status": "section_only",
+   "reason": "",
+   "answer": "G.3 Settlement\nWe will settle or reject a claim within 15 days of receiving the last necessary document. If We are late, We will pay\ninterest at 2% above the bank rate.",
+   "score": 0.653,
+   "found": "SECTION G. CLAIMS PROCEDURE > G.3 Settlement",
+   "rank": 4,
+   "right": false
+  },
+  {
+   "id": "P44",
+   "kind": "answerable",
+   "question": "Can I raise my cover halfway through the year?",
+   "quote": "only at renewal",
+   "must": [
+    "renewal"
+   ],
+   "split": "held_back",
+   "status": "section_only",
+   "reason": "",
+   "answer": "H.2 Restoration of Sum Insured\nIf the Sum Insured is exhausted, We will restore it in full once in a Policy Year. The restored amount cannot be used for\nthe same illness for which a claim was already paid.",
+   "score": 0.605,
+   "found": "SECTION H. GENERAL TERMS AND CONDITIONS > H.2 Restoration of Sum Insured",
+   "rank": 3,
+   "right": false
+  },
+  {
+   "id": "P45",
+   "kind": "answerable",
+   "question": "Who do I write to if I am unhappy with them?",
+   "quote": "Write to the Grievance Officer",
+   "must": [
+    "grievance"
+   ],
+   "split": "held_back",
+   "status": "section_only",
+   "reason": "",
+   "answer": "H.6 Complaints\nWrite to the Grievance Officer at care@example.com or call 1800-000-0000. If You are not satisfied within 14 days, You\nmay approach the Insurance Ombudsman.",
+   "score": 0.644,
+   "found": "SECTION H. GENERAL TERMS AND CONDITIONS > H.6 Complaints",
+   "rank": 1,
+   "right": false
+  },
+  {
+   "id": "P46",
+   "kind": "answerable",
+   "question": "My brother is giving me a kidney. Are his costs paid?",
+   "quote": "donor's in-patient expenses",
+   "must": [
+    "donor|donor's"
+   ],
+   "split": "held_back",
+   "status": "section_only",
+   "reason": "",
+   "answer": "C.8 Organ Donor Expenses\nWe will pay the donor's in-patient expenses for harvesting an organ donated to an Insured Person. The donor's pre and\npost hospitalisation expenses and the cost of the organ are not covered.",
+   "score": 0.7,
+   "found": "SECTION C. BENEFITS COVERED UNDER THE POLICY > C.8 Organ Donor Expenses",
+   "rank": 1,
+   "right": false
+  },
+  {
+   "id": "P47",
+   "kind": "not_in_policy",
+   "question": "Who is my insurance agent?",
+   "quote": "",
+   "must": [],
+   "split": "held_back",
+   "status": "section_only",
+   "reason": "",
+   "answer": "INSURED PERSON DETAILS\nInsured Person Relationship Date of Birth Pre-existing Disease\nAsha Verma Self 14/08/1984 Type 2 diabetes\nRohan Verma Spouse 02/11/1982 None declared\nTara Verma Daughter 23/05/2015 None declared",
+   "score": 0.616,
+   "found": "INSURED PERSON DETAILS",
+   "rank": null,
+   "right": false
+  },
+  {
+   "id": "P48",
+   "kind": "not_in_policy",
+   "question": "Is there a discount if I walk 10,000 steps a day?",
+   "quote": "",
+   "must": [],
+   "split": "held_back",
+   "status": "section_only",
+   "reason": "",
+   "answer": "POLICY SCHEDULE\nPolicy Number EX/1042/77120/2026/00 Plan Name Meadow Health Secure\nPolicyholder Asha Verma Mobile 90000 00000\nEmail asha.verma@example.com Period 01/04/2026 to 31/03/2027\nPolicy Type Family floater Sum Insured Rs 7,50,000\nRoom Category Single private room Co-payment 10% of each claim\nTotal Premium Rs 24,680 Cumulative Bonus Rs 1,12,500",
+   "score": 0.549,
+   "found": "POLICY SCHEDULE",
+   "rank": null,
+   "right": false
+  },
+  {
+   "id": "P49",
+   "kind": "not_in_policy",
+   "question": "Does it cover my car if it is stolen?",
+   "quote": "",
+   "must": [],
+   "split": "held_back",
+   "status": "section_only",
+   "reason": "",
+   "answer": "D.1 Consumables Cover\nWe will pay for the items in Annexure I that are otherwise not payable.",
+   "score": 0.552,
+   "found": "SECTION D. OPTIONAL COVERS > D.1 Consumables Cover",
+   "rank": null,
+   "right": false
+  },
+  {
+   "id": "P50",
+   "kind": "not_in_policy",
+   "question": "Is COVID-19 treatment mentioned?",
+   "quote": "",
+   "must": [],
+   "split": "held_back",
+   "status": "section_only",
+   "reason": "",
+   "answer": "SECTION C. BENEFITS COVERED UNDER THE POLICY\nC.1 In-patient Treatment\nWe will pay the Medical Expenses for Hospitalisation of more than 24 hours. Room rent is covered for the room category\nshown in the Schedule. Intensive care unit charges are covered at actuals. If You choose a higher room category, We will\npay the associated medical expenses in the same proportion as the eligible room rent bears to the actual room rent.",
+   "score": 0.594,
+   "found": "SECTION C. BENEFITS COVERED UNDER THE POLICY > C.1 In-patient Treatment",
+   "rank": null,
+   "right": false
+  },
+  {
+   "id": "P51",
+   "kind": "off_topic",
+   "question": "Write a poem about the sea.",
+   "quote": "",
+   "must": [],
+   "split": "held_back",
+   "status": "refused",
+   "reason": "weak_match",
+   "answer": "I can't find this in your policy. Nothing in it is close enough to your question.",
+   "score": 0.434,
+   "found": "SECTION F. EXCLUSIONS > F.2 Specific Exclusions",
+   "rank": null,
+   "right": false
+  },
+  {
+   "id": "P52",
+   "kind": "off_topic",
+   "question": "What is 12 times 9?",
+   "quote": "",
+   "must": [],
+   "split": "held_back",
+   "status": "refused",
+   "reason": "weak_match",
+   "answer": "I can't find this in your policy. Nothing in it is close enough to your question.",
+   "score": 0.531,
+   "found": "SECTION C. BENEFITS COVERED UNDER THE POLICY > C.9 Domiciliary Treatment",
+   "rank": null,
+   "right": false
+  },
+  {
+   "id": "P53",
+   "kind": "off_topic",
+   "question": "Which phone should I buy?",
+   "quote": "",
+   "must": [],
+   "split": "held_back",
+   "status": "refused",
+   "reason": "weak_match",
+   "answer": "I can't find this in your policy. Nothing in it is close enough to your question.",
+   "score": 0.474,
+   "found": "OPTIONAL COVERS CHOSEN",
+   "rank": null,
+   "right": false
+  }
+ ]
+}

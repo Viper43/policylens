@@ -31,8 +31,9 @@ class VectorStore:
         self.chunks = chunks
 
     @classmethod
-    def build(cls, chunks: list[Chunk]) -> "VectorStore":
-        vectors = embed_sections([c.text for c in chunks])
+    def build(cls, chunks: list[Chunk], texts: list[str] | None = None) -> "VectorStore":
+        """Index the chunks. Give texts to search by something other than the chunk's own words."""
+        vectors = embed_sections(texts or [c.text for c in chunks])
         index = faiss.IndexFlatIP(vectors.shape[1])  # exact search: plenty fast for this size
         index.add(vectors)
         return cls(index, chunks)

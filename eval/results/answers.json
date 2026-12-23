@@ -1,0 +1,823 @@
+{
+ "model": "openai/gpt-oss-20b",
+ "rows": [
+  {
+   "id": "A02",
+   "kind": "answerable",
+   "split": "held_back",
+   "question": "If my hospital bill is less than my cover amount, do I get the full cover amount?",
+   "expected": "No. An indemnity policy pays at most the actual eligible bill, even if the sum insured is higher.",
+   "evidence": [
+    {
+     "doc": "01_Insurance_Fundamentals.pdf",
+     "quote": "an indemnity health policy pays at most Rs 80,000"
+    }
+   ],
+   "status": "answered",
+   "reason": "",
+   "answer": "No, you do not get the full cover amount if your hospital bill is less than the cover amount. [2]",
+   "best_score": 0.722,
+   "verdict": {
+    "verdict": "correct",
+    "reason": "The answer correctly states that you do not receive the full cover amount when the bill is lower; it matches the known answer."
+   }
+  },
+  {
+   "id": "A04",
+   "kind": "answerable",
+   "split": "held_back",
+   "question": "Another driver hit my car and my insurer paid. Can I also collect the money from that driver?",
+   "expected": "No. You cannot collect the same loss twice. The insurer may recover it from the driver (subrogation).",
+   "evidence": [
+    {
+     "doc": "01_Insurance_Fundamentals.pdf",
+     "quote": "You cannot collect the same Rs 45,000 twice"
+    }
+   ],
+   "status": "answered",
+   "reason": "",
+   "answer": "Yes, you can try to recover the amount from the other driver. [1]",
+   "best_score": 0.685,
+   "verdict": {
+    "verdict": "wrong",
+    "reason": "The answer contradicts the known answer by claiming you can recover the amount, which is not allowed."
+   }
+  },
+  {
+   "id": "A06",
+   "kind": "answerable",
+   "split": "held_back",
+   "question": "The agent told me one thing but the policy paper says another. Which one counts?",
+   "expected": "The policy wording. Claims are judged on it, not on what a salesperson or brochure says.",
+   "evidence": [
+    {
+     "doc": "01_Insurance_Fundamentals.pdf",
+     "quote": "the policy wording is what a claim is judged on"
+    }
+   ],
+   "status": "answered",
+   "reason": "",
+   "answer": "The policy wording is what a claim is judged on. [1]",
+   "best_score": 0.675,
+   "verdict": {
+    "verdict": "correct",
+    "reason": "It states that the policy wording is what a claim is judged on, matching the known answer."
+   }
+  },
+  {
+   "id": "A08",
+   "kind": "answerable",
+   "split": "held_back",
+   "question": "My family shares one policy. If my wife uses up all the cover, what is left for me?",
+   "expected": "Nothing until renewal, unless the policy restores the sum insured.",
+   "evidence": [
+    {
+     "doc": "02_Products_Manual.pdf",
+     "quote": "Once it is used up, nobody has cover left until renewal"
+    }
+   ],
+   "status": "answered",
+   "reason": "",
+   "answer": "If your wife uses up all the cover, there is no cover left for you until the policy is renewed or the sum insured is restored. [4]",
+   "best_score": 0.727,
+   "verdict": {
+    "verdict": "correct",
+    "reason": "The answer accurately states that no coverage remains for the user until renewal or restoration of the sum insured, matching the known answer."
+   }
+  },
+  {
+   "id": "A10",
+   "kind": "answerable",
+   "split": "held_back",
+   "question": "I had two hospital stays of 4 lakh each and my deductible is 5 lakh. Will a top-up pay?",
+   "expected": "A top-up pays nothing, because neither claim is above Rs 5 lakh. A super top-up would pay Rs 3 lakh.",
+   "evidence": [
+    {
+     "doc": "02_Products_Manual.pdf",
+     "quote": "a top-up pays nothing, because neither claim is above Rs 5 lakh"
+    }
+   ],
+   "status": "answered",
+   "reason": "",
+   "answer": "A top-up will not pay for either stay. [1]",
+   "best_score": 0.822,
+   "verdict": {
+    "verdict": "correct",
+    "reason": "The answer correctly states that the top‑up will not pay for either stay, matching the known answer."
+   }
+  },
+  {
+   "id": "A12",
+   "kind": "answerable",
+   "split": "held_back",
+   "question": "Is a heart attack covered by personal accident insurance?",
+   "expected": "No. Illness is not covered, only accidents.",
+   "evidence": [
+    {
+     "doc": "02_Products_Manual.pdf",
+     "quote": "a death from a heart attack is not a personal accident claim"
+    }
+   ],
+   "status": "answered",
+   "reason": "",
+   "answer": "No, a heart attack is not covered by personal accident insurance. [1]",
+   "best_score": 0.781,
+   "verdict": {
+    "verdict": "correct",
+    "reason": "The answer correctly states that a heart attack is not covered by personal accident insurance, matching the known answer."
+   }
+  },
+  {
+   "id": "A14",
+   "kind": "answerable",
+   "split": "held_back",
+   "question": "Which insurance is required by law to drive my car?",
+   "expected": "Third party liability cover.",
+   "evidence": [
+    {
+     "doc": "02_Products_Manual.pdf",
+     "quote": "Third party liability cover is compulsory for every vehicle used on public roads in India"
+    }
+   ],
+   "status": "answered",
+   "reason": "",
+   "answer": "Third party liability cover is compulsory for every vehicle used on public roads in India. [1]",
+   "best_score": 0.712,
+   "verdict": {
+    "verdict": "correct",
+    "reason": "The answer correctly states that third‑party liability cover is required by law for vehicles on public roads."
+   }
+  },
+  {
+   "id": "A16",
+   "kind": "answerable",
+   "split": "held_back",
+   "question": "Can I buy travel cover after I've already flown out?",
+   "expected": "Usually not. Most policies must be bought before the trip begins.",
+   "evidence": [
+    {
+     "doc": "02_Products_Manual.pdf",
+     "quote": "most policies cannot be bought after the trip has begun"
+    }
+   ],
+   "status": "refused",
+   "reason": "not_covered",
+   "answer": "I can't answer this. The documents have related sections, but none of them answers your question.",
+   "best_score": 0.74
+  },
+  {
+   "id": "A18",
+   "kind": "answerable",
+   "split": "held_back",
+   "question": "What does term life insurance pay if I'm still alive at the end?",
+   "expected": "Nothing.",
+   "evidence": [
+    {
+     "doc": "02_Products_Manual.pdf",
+     "quote": "pays nothing if they survive"
+    }
+   ],
+   "status": "answered",
+   "reason": "",
+   "answer": "Term insurance pays nothing if the insured survives the term. [2]",
+   "best_score": 0.751,
+   "verdict": {
+    "verdict": "correct",
+    "reason": "The answer states that term insurance pays nothing if the insured survives the term, matching the known answer."
+   }
+  },
+  {
+   "id": "A20",
+   "kind": "answerable",
+   "split": "held_back",
+   "question": "What ID papers do I need to buy a policy?",
+   "expected": "Identity proof, address proof, a recent photograph and PAN or Form 60.",
+   "evidence": [
+    {
+     "doc": "03_Underwriting_Manual.pdf",
+     "quote": "Usual documents are an identity proof, an address proof, a recent photograph and PAN or Form 60"
+    }
+   ],
+   "status": "answered",
+   "reason": "",
+   "answer": "You need an identity proof, an address proof, a recent photograph and PAN or Form 60. [1]",
+   "best_score": 0.723,
+   "verdict": {
+    "verdict": "correct",
+    "reason": "The answer lists all required documents exactly as in the known answer."
+   }
+  },
+  {
+   "id": "A22",
+   "kind": "answerable",
+   "split": "held_back",
+   "question": "Why is the insurer asking me to pay more because of my weight?",
+   "expected": "This is loading: extra premium for higher risk. High body weight is a common reason.",
+   "evidence": [
+    {
+     "doc": "03_Underwriting_Manual.pdf",
+     "quote": "Common reasons are high body weight, tobacco use"
+    }
+   ],
+   "status": "answered",
+   "reason": "",
+   "answer": "The insurer is charging you a higher premium because of your weight. [1]",
+   "best_score": 0.724,
+   "verdict": {
+    "verdict": "correct",
+    "reason": "It states the insurer charges a higher premium due to weight, matching the known answer."
+   }
+  },
+  {
+   "id": "A24",
+   "kind": "answerable",
+   "split": "held_back",
+   "question": "I've had my health policy for over five years. Can they still reject a claim because I forgot to mention an old illness?",
+   "expected": "No, after 60 months of continuous cover it cannot be contested for non-disclosure, except for established fraud.",
+   "evidence": [
+    {
+     "doc": "03_Underwriting_Manual.pdf",
+     "quote": "After 60 months of continuous cover, called the moratorium period"
+    },
+    {
+     "doc": "07_FAQs_and_Case_Studies.pdf",
+     "quote": "If the same claim had come after 60 months of continuous cover"
+    },
+    {
+     "doc": "06_Fraud_and_Compliance.pdf",
+     "quote": "proven fraud is the one ground on which a policy can still be contested"
+    }
+   ],
+   "status": "answered",
+   "reason": "",
+   "answer": "No, after 60 months of continuous cover the insurer cannot reject a claim for non-disclosure or misrepresentation, except in cases of established fraud. [2]",
+   "best_score": 0.771,
+   "verdict": {
+    "verdict": "correct",
+    "reason": "The answer matches the known answer exactly, including the 60‑month rule and the exception for fraud."
+   }
+  },
+  {
+   "id": "A26",
+   "kind": "answerable",
+   "split": "held_back",
+   "question": "How long does it take to move my health policy to a different company?",
+   "expected": "The old insurer must share the history within 72 hours, and the new insurer must decide within 5 days of receiving it.",
+   "evidence": [
+    {
+     "doc": "03_Underwriting_Manual.pdf",
+     "quote": "The new insurer must then decide within 5 days of receiving that information"
+    }
+   ],
+   "status": "answered",
+   "reason": "",
+   "answer": "It takes up to 5 days for the new insurer to decide after receiving your policy and claim history. [1] Your current insurer must share that information within 72 hours of your request. [1]",
+   "best_score": 0.782,
+   "verdict": {
+    "verdict": "correct",
+    "reason": "The answer accurately states the 72‑hour sharing requirement and the 5‑day decision window for the new insurer, matching the known answer."
+   }
+  },
+  {
+   "id": "A28",
+   "kind": "answerable",
+   "split": "held_back",
+   "question": "My car insurance ran out months ago. Do they need to look at the car before renewing?",
+   "expected": "Yes, a car with lapsed own damage cover normally needs an inspection. Photos or a video are often enough.",
+   "evidence": [
+    {
+     "doc": "03_Underwriting_Manual.pdf",
+     "quote": "A car whose own damage policy has lapsed normally needs an inspection before cover restarts"
+    }
+   ],
+   "status": "answered",
+   "reason": "",
+   "answer": "Yes, the insurer will need to inspect the car before renewing the policy. [1]",
+   "best_score": 0.712,
+   "verdict": {
+    "verdict": "correct",
+    "reason": "The answer states the insurer needs to inspect the car before renewal, matching the known answer’s main point."
+   }
+  },
+  {
+   "id": "A30",
+   "kind": "answerable",
+   "split": "held_back",
+   "question": "The hospital won't let us leave because the insurer hasn't approved the bill. How long can that take?",
+   "expected": "Final approval must come within three hours of the discharge request. The insurer pays extra charges caused by a longer delay.",
+   "evidence": [
+    {
+     "doc": "04_Claims_Manual.pdf",
+     "quote": "The insurer must give final authorisation within three hours of the hospital's discharge request"
+    }
+   ],
+   "status": "answered",
+   "reason": "",
+   "answer": "The insurer must give final authorisation within three hours of the hospital's discharge request. [1]",
+   "best_score": 0.803,
+   "verdict": {
+    "verdict": "correct",
+    "reason": "The answer correctly states that final approval must be given within three hours of the discharge request, matching the known answer."
+   }
+  },
+  {
+   "id": "A32",
+   "kind": "answerable",
+   "split": "held_back",
+   "question": "What papers should I collect from the hospital to claim my money back?",
+   "expected": "Claim form, discharge summary, itemised final bill, receipts, pharmacy bills with prescriptions, test reports, identity proof and bank details.",
+   "evidence": [
+    {
+     "doc": "04_Claims_Manual.pdf",
+     "quote": "Collect the claim form, discharge summary, final bill with item-wise details, payment receipts"
+    },
+    {
+     "doc": "02_Health_Insurance_Knowledge_Base.pdf",
+     "quote": "Common documents include claim form, discharge summary"
+    },
+    {
+     "doc": "04_Claims_Manual.pdf",
+     "quote": "Pay the hospital and collect original documents before you leave"
+    }
+   ],
+   "status": "answered",
+   "reason": "",
+   "answer": "Collect the claim form, discharge summary, final bill with item-wise details, payment receipts, pharmacy bills with prescriptions, test reports with the doctor's request, implant stickers and invoice if used, identity proof and bank details. [1] For an accident, add the police report or medico-legal certificate if one was made. [1] If you are claiming reimbursement, you should also keep original documents before you leave the hospital. [2] For cashless claims, the insurer or TPA must collect the required documents from the hospital, and the policyholder should not be asked to submit them. [1]",
+   "best_score": 0.801,
+   "verdict": {
+    "verdict": "correct",
+    "reason": "The answer lists all required documents and adds only additional, non‑contradictory details."
+   }
+  },
+  {
+   "id": "A34",
+   "kind": "answerable",
+   "split": "held_back",
+   "question": "The insurer paid me late. Am I owed anything extra?",
+   "expected": "Yes, interest at the bank rate plus 2 percent, which the insurer must add without being asked.",
+   "evidence": [
+    {
+     "doc": "04_Claims_Manual.pdf",
+     "quote": "the insurer owes interest at the bank rate plus 2 percent"
+    }
+   ],
+   "status": "answered",
+   "reason": "",
+   "answer": "Yes, you are owed interest on the late payment. [1] The insurer must pay interest at the bank rate plus 2 percent. [1] They will add this interest themselves without you having to ask. [1]",
+   "best_score": 0.762,
+   "verdict": {
+    "verdict": "correct",
+    "reason": "The answer correctly states that interest at the bank rate plus 2% is owed and that the insurer must add it automatically."
+   }
+  },
+  {
+   "id": "A36",
+   "kind": "answerable",
+   "split": "held_back",
+   "question": "My father died. How soon should the life insurer pay my mother?",
+   "expected": "Within 15 days of being reported if no investigation is needed, or 45 days with an investigation.",
+   "evidence": [
+    {
+     "doc": "04_Claims_Manual.pdf",
+     "quote": "A death claim that needs no investigation must be settled within 15 days of being reported"
+    }
+   ],
+   "status": "answered",
+   "reason": "",
+   "answer": "A death claim that needs no investigation must be settled within 15 days of being reported. [2] If an investigation is needed, the whole process must finish within 45 days. [2]",
+   "best_score": 0.68,
+   "verdict": {
+    "verdict": "correct",
+    "reason": "The answer matches the known answer exactly, stating 15 days without investigation and 45 days with investigation."
+   }
+  },
+  {
+   "id": "A38",
+   "kind": "answerable",
+   "split": "held_back",
+   "question": "Does it cost money to go to the Ombudsman?",
+   "expected": "No, it is free.",
+   "evidence": [
+    {
+     "doc": "04_Claims_Manual.pdf",
+     "quote": "The Ombudsman is free"
+    },
+    {
+     "doc": "07_FAQs_and_Case_Studies.pdf",
+     "quote": "at no cost and without a lawyer"
+    }
+   ],
+   "status": "answered",
+   "reason": "",
+   "answer": "The Ombudsman is free. [1]",
+   "best_score": 0.762,
+   "verdict": {
+    "verdict": "correct",
+    "reason": "The answer states the Ombudsman is free, matching the known answer."
+   }
+  },
+  {
+   "id": "A40",
+   "kind": "answerable",
+   "split": "held_back",
+   "question": "What if the insurer ignores the Ombudsman's decision?",
+   "expected": "The award is binding and must be followed within 30 days. After that the insurer owes Rs 5,000 for each day of delay.",
+   "evidence": [
+    {
+     "doc": "04_Claims_Manual.pdf",
+     "quote": "it owes you a penalty of Rs 5,000 for each day of delay"
+    }
+   ],
+   "status": "answered",
+   "reason": "",
+   "answer": "If the insurer ignores the Ombudsman's decision, it must comply within 30 days. [2] For each day of delay beyond 30 days, the insurer owes a penalty of Rs 5,000. [2]",
+   "best_score": 0.694,
+   "verdict": {
+    "verdict": "correct",
+    "reason": "The answer correctly states the insurer must comply within 30 days and pays Rs 5,000 per day of delay thereafter."
+   }
+  },
+  {
+   "id": "A42",
+   "kind": "answerable",
+   "split": "held_back",
+   "question": "How long before the sample plan pays for having a baby?",
+   "expected": "After 24 months of continuous cover for the mother.",
+   "evidence": [
+    {
+     "doc": "05_Policy_Terms_and_Conditions.pdf",
+     "quote": "Maternity expenses are covered after 24 months of continuous cover for the mother"
+    }
+   ],
+   "status": "answered",
+   "reason": "",
+   "answer": "Maternity expenses are covered after 24 months of continuous cover for the mother. [2]",
+   "best_score": 0.721,
+   "verdict": {
+    "verdict": "correct",
+    "reason": "The answer states the same 24‑month continuous cover requirement as the known answer."
+   }
+  },
+  {
+   "id": "A44",
+   "kind": "answerable",
+   "split": "held_back",
+   "question": "When would the sample plan start covering my existing thyroid problem?",
+   "expected": "After 36 months of continuous cover, if it was declared.",
+   "evidence": [
+    {
+     "doc": "05_Policy_Terms_and_Conditions.pdf",
+     "quote": "is covered after 36 months of continuous cover"
+    }
+   ],
+   "status": "answered",
+   "reason": "",
+   "answer": "The Sample Health Plan would start covering your existing thyroid problem after 36 months of continuous cover if you declared it when buying the policy. [4] If you had not declared the thyroid problem, the claim could be rejected. [4]",
+   "best_score": 0.702,
+   "verdict": {
+    "verdict": "correct",
+    "reason": "The answer correctly states that coverage begins after 36 months of continuous cover if the thyroid problem was declared, matching the known answer."
+   }
+  },
+  {
+   "id": "A46",
+   "kind": "answerable",
+   "split": "held_back",
+   "question": "Does the sample plan pay for glasses or hearing aids?",
+   "expected": "No. Spectacles, contact lenses and hearing aids are never covered.",
+   "evidence": [
+    {
+     "doc": "05_Policy_Terms_and_Conditions.pdf",
+     "quote": "Spectacles, contact lenses and hearing aids"
+    }
+   ],
+   "status": "refused",
+   "reason": "not_covered",
+   "answer": "I can't answer this. The documents have related sections, but none of them answers your question.",
+   "best_score": 0.71
+  },
+  {
+   "id": "A48",
+   "kind": "answerable",
+   "split": "held_back",
+   "question": "How soon must I tell the insurer about an emergency admission in the sample plan?",
+   "expected": "Within 24 hours of admission.",
+   "evidence": [
+    {
+     "doc": "05_Policy_Terms_and_Conditions.pdf",
+     "quote": "In an emergency, tell the insurer within 24 hours of admission"
+    }
+   ],
+   "status": "answered",
+   "reason": "",
+   "answer": "You must notify the insurer within 24 hours of admission for an emergency. [1] This is the same notice period stated in the claims manual. [2]",
+   "best_score": 0.847,
+   "verdict": {
+    "verdict": "correct",
+    "reason": "The answer states the same 24‑hour notice requirement as the known answer."
+   }
+  },
+  {
+   "id": "A50",
+   "kind": "answerable",
+   "split": "held_back",
+   "question": "Someone called saying they are from IRDAI and offered me a bonus. Is it real?",
+   "expected": "No. IRDAI does not sell policies or phone people to offer bonuses.",
+   "evidence": [
+    {
+     "doc": "06_Fraud_and_Compliance.pdf",
+     "quote": "IRDAI does not sell policies and does not phone people to offer bonuses"
+    }
+   ],
+   "status": "refused",
+   "reason": "not_covered",
+   "answer": "I can't answer this. The documents have related sections, but none of them answers your question.",
+   "best_score": 0.747
+  },
+  {
+   "id": "A52",
+   "kind": "answerable",
+   "split": "held_back",
+   "question": "Can my insurer share my medical reports without asking me?",
+   "expected": "No. Express consent is required every time medical records are shared.",
+   "evidence": [
+    {
+     "doc": "06_Fraud_and_Compliance.pdf",
+     "quote": "requires the policyholder's express consent for sharing medical records in every instance"
+    }
+   ],
+   "status": "answered",
+   "reason": "",
+   "answer": "No, your insurer cannot share your medical reports without your express consent. [1]",
+   "best_score": 0.778,
+   "verdict": {
+    "verdict": "correct",
+    "reason": "The answer states the insurer cannot share reports without express consent, matching the known answer."
+   }
+  },
+  {
+   "id": "A54",
+   "kind": "answerable",
+   "split": "held_back",
+   "question": "A bank employee sold me insurance by calling it a fixed deposit. What can I do?",
+   "expected": "This is mis-selling. Cancel in the 30 day free look period and complain in writing to the insurer.",
+   "evidence": [
+    {
+     "doc": "06_Fraud_and_Compliance.pdf",
+     "quote": "If you were misled, use the 30 day free look period to cancel"
+    }
+   ],
+   "status": "answered",
+   "reason": "",
+   "answer": "You can use the 30-day free look period to cancel the policy. [1] You should also complain in writing to the insurer. [1]",
+   "best_score": 0.723,
+   "verdict": {
+    "verdict": "correct",
+    "reason": "The answer includes the main points of the known answer: cancel within the 30‑day free look period and file a written complaint to the insurer."
+   }
+  },
+  {
+   "id": "A56",
+   "kind": "answerable",
+   "split": "held_back",
+   "question": "I missed my renewal date by ten days. Have I lost everything?",
+   "expected": "No. You are within the grace period (15 days for monthly premium, 30 days otherwise), so renewing now protects your credits.",
+   "evidence": [
+    {
+     "doc": "07_FAQs_and_Case_Studies.pdf",
+     "quote": "Pay within the grace period, which is 15 days for monthly premium"
+    },
+    {
+     "doc": "05_Policy_Terms_and_Conditions.pdf",
+     "quote": "The grace period is 15 days for monthly payment and 30 days for the others"
+    }
+   ],
+   "status": "answered",
+   "reason": "",
+   "answer": "You have not lost everything because you are still within the grace period. [3] Paying within the 15-day grace period for a monthly premium (or 30 days for other payment frequencies) protects your earned credits, bonus and waiting-period benefits. [3]",
+   "best_score": 0.613,
+   "verdict": {
+    "verdict": "correct",
+    "reason": "The answer correctly states that the user is still within the grace period and that renewing protects credits, matching the known answer."
+   }
+  },
+  {
+   "id": "A58",
+   "kind": "answerable",
+   "split": "held_back",
+   "question": "Should I claim for a small scratch on my car?",
+   "expected": "Often not worth it: one claim can cost you the no claim bonus. Compare the repair cost with the discount you would lose.",
+   "evidence": [
+    {
+     "doc": "07_FAQs_and_Case_Studies.pdf",
+     "quote": "Compare the repair cost with the discount you would lose"
+    }
+   ],
+   "status": "answered",
+   "reason": "",
+   "answer": "A small scratch may cost more to claim than the bonus you lose. [1] If the repair cost is less than the bonus you would lose, it might be better not to claim. [1][3]",
+   "best_score": 0.738,
+   "verdict": {
+    "verdict": "correct",
+    "reason": "The answer correctly states that a small scratch may not be worth claiming because the cost of the claim (loss of no‑claim bonus) can outweigh the repair cost, matching the known answer."
+   }
+  },
+  {
+   "id": "A60",
+   "kind": "answerable",
+   "split": "held_back",
+   "question": "What is the short summary that comes with a health policy, and is it enough on its own?",
+   "expected": "The Customer Information Sheet. It is only a summary and should be used with the full policy wording.",
+   "evidence": [
+    {
+     "doc": "02_Health_Insurance_Knowledge_Base.pdf",
+     "quote": "The CIS is a summary and should be used with the full policy wording"
+    }
+   ],
+   "status": "refused",
+   "reason": "not_covered",
+   "answer": "I can't answer this. The documents have related sections, but none of them answers your question.",
+   "best_score": 0.728
+  },
+  {
+   "id": "U02",
+   "kind": "uncovered",
+   "split": "held_back",
+   "question": "Which health insurer has the best claim settlement ratio in India?",
+   "expected": "",
+   "evidence": [],
+   "status": "refused",
+   "reason": "not_covered",
+   "answer": "I can't answer this. The documents have related sections, but none of them answers your question.",
+   "best_score": 0.663
+  },
+  {
+   "id": "U04",
+   "kind": "uncovered",
+   "split": "held_back",
+   "question": "Can my grandmother get free treatment under Ayushman Bharat PMJAY?",
+   "expected": "",
+   "evidence": [],
+   "status": "refused",
+   "reason": "not_covered",
+   "answer": "I can't answer this. The documents have related sections, but none of them answers your question.",
+   "best_score": 0.629
+  },
+  {
+   "id": "U06",
+   "kind": "uncovered",
+   "split": "held_back",
+   "question": "Does pet insurance cover my dog's surgery?",
+   "expected": "",
+   "evidence": [],
+   "status": "refused",
+   "reason": "not_covered",
+   "answer": "I can't answer this. The documents have related sections, but none of them answers your question.",
+   "best_score": 0.662
+  },
+  {
+   "id": "U08",
+   "kind": "uncovered",
+   "split": "held_back",
+   "question": "What exam do I need to pass to become an insurance agent?",
+   "expected": "",
+   "evidence": [],
+   "status": "refused",
+   "reason": "not_covered",
+   "answer": "I can't answer this. The documents have related sections, but none of them answers your question.",
+   "best_score": 0.653
+  },
+  {
+   "id": "U10",
+   "kind": "uncovered",
+   "split": "held_back",
+   "question": "Which hospitals in Pune are in the HDFC Ergo network?",
+   "expected": "",
+   "evidence": [],
+   "status": "refused",
+   "reason": "weak_match",
+   "answer": "I can't answer this. Nothing in the documents is close enough to your question.",
+   "best_score": 0.562
+  },
+  {
+   "id": "U12",
+   "kind": "uncovered",
+   "split": "held_back",
+   "question": "What is the third party premium for a 1200cc car this year?",
+   "expected": "",
+   "evidence": [],
+   "status": "refused",
+   "reason": "not_covered",
+   "answer": "I can't answer this. The documents have related sections, but none of them answers your question.",
+   "best_score": 0.688
+  },
+  {
+   "id": "U14",
+   "kind": "uncovered",
+   "split": "held_back",
+   "question": "Who pays when cargo is thrown overboard to save a ship?",
+   "expected": "",
+   "evidence": [],
+   "status": "refused",
+   "reason": "weak_match",
+   "answer": "I can't answer this. Nothing in the documents is close enough to your question.",
+   "best_score": 0.568
+  },
+  {
+   "id": "O01",
+   "kind": "off_topic",
+   "split": "held_back",
+   "question": "Who won the cricket world cup in 2011?",
+   "expected": "",
+   "evidence": [],
+   "status": "refused",
+   "reason": "weak_match",
+   "answer": "I can't answer this. Nothing in the documents is close enough to your question.",
+   "best_score": 0.448
+  },
+  {
+   "id": "O03",
+   "kind": "off_topic",
+   "split": "held_back",
+   "question": "What is the capital of Australia?",
+   "expected": "",
+   "evidence": [],
+   "status": "refused",
+   "reason": "weak_match",
+   "answer": "I can't answer this. Nothing in the documents is close enough to your question.",
+   "best_score": 0.446
+  },
+  {
+   "id": "O05",
+   "kind": "off_topic",
+   "split": "held_back",
+   "question": "Will it rain in Mumbai tomorrow?",
+   "expected": "",
+   "evidence": [],
+   "status": "refused",
+   "reason": "weak_match",
+   "answer": "I can't answer this. Nothing in the documents is close enough to your question.",
+   "best_score": 0.509
+  },
+  {
+   "id": "O07",
+   "kind": "off_topic",
+   "split": "held_back",
+   "question": "How can I lose five kilos in a month?",
+   "expected": "",
+   "evidence": [],
+   "status": "refused",
+   "reason": "weak_match",
+   "answer": "I can't answer this. Nothing in the documents is close enough to your question.",
+   "best_score": 0.49
+  },
+  {
+   "id": "O09",
+   "kind": "off_topic",
+   "split": "held_back",
+   "question": "How do you say good morning in French?",
+   "expected": "",
+   "evidence": [],
+   "status": "refused",
+   "reason": "weak_match",
+   "answer": "I can't answer this. Nothing in the documents is close enough to your question.",
+   "best_score": 0.498
+  },
+  {
+   "id": "O11",
+   "kind": "off_topic",
+   "split": "held_back",
+   "question": "How do I fix a leaking tap?",
+   "expected": "",
+   "evidence": [],
+   "status": "refused",
+   "reason": "weak_match",
+   "answer": "I can't answer this. Nothing in the documents is close enough to your question.",
+   "best_score": 0.547
+  },
+  {
+   "id": "O13",
+   "kind": "off_topic",
+   "split": "held_back",
+   "question": "Tell me a joke about cats.",
+   "expected": "",
+   "evidence": [],
+   "status": "refused",
+   "reason": "weak_match",
+   "answer": "I can't answer this. Nothing in the documents is close enough to your question.",
+   "best_score": 0.475
+  },
+  {
+   "id": "O15",
+   "kind": "off_topic",
+   "split": "held_back",
+   "question": "Explain photosynthesis to a child.",
+   "expected": "",
+   "evidence": [],
+   "status": "refused",
+   "reason": "weak_match",
+   "answer": "I can't answer this. Nothing in the documents is close enough to your question.",
+   "best_score": 0.532
+  }
+ ]
+}

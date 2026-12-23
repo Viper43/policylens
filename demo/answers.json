@@ -1,0 +1,394 @@
+[
+ {
+  "question": "How long can the insurer take to approve a cashless request?",
+  "status": "answered",
+  "answer": "The insurer must decide on a cashless request immediately and not later than one hour after receiving it. [1]",
+  "reason": "",
+  "best_score": 0.888,
+  "sources": [
+   {
+    "number": 1,
+    "doc": "04_Claims_Manual.pdf",
+    "title": "How long cashless approval may take",
+    "page": 1,
+    "page_end": 1,
+    "score": 0.888,
+    "text": "3. How long cashless approval may take\nThe insurer must decide on a cashless request immediately and not later than one hour after\nreceiving it. This comes from the IRDAI health insurance circular of May 2024. If an hour has passed,\nask the hospital desk whether the insurer has raised a question, since an unanswered question is the\nmost common reason for a delay.",
+    "used": true
+   },
+   {
+    "number": 2,
+    "doc": "04_Claims_Manual.pdf",
+    "title": "Getting cashless approval for planned treatment",
+    "page": 1,
+    "page_end": 1,
+    "score": 0.784,
+    "text": "2. Getting cashless approval for planned treatment\n- Choose a hospital in the insurer's network and confirm it with the insurer, because lists change.\n- Give the hospital your policy card and photo identity at the insurance desk.\n- The hospital sends a pre-authorisation request with the diagnosis and estimated cost.\n- The insurer approves, asks a question or declines.\n- You pay only for items that are not covered, plus any co-payment or deductible.\nStart a few days before admission so that questions can be answered in time.",
+    "used": false
+   },
+   {
+    "number": 3,
+    "doc": "03_Underwriting_Manual.pdf",
+    "title": "Time limit for a decision on your proposal",
+    "page": 1,
+    "page_end": 1,
+    "score": 0.744,
+    "text": "3. Time limit for a decision on your proposal\nThe insurer must tell you its decision within 7 days of receiving the proposal. If it needs more\ninformation, it must ask for everything at once within the same 7 days. For life and health policies, no\npremium deposit has to be paid with the proposal form, except where cover starts as soon as the\npremium is received.",
+    "used": false
+   },
+   {
+    "number": 4,
+    "doc": "04_Claims_Manual.pdf",
+    "title": "How long discharge approval may take",
+    "page": 1,
+    "page_end": 1,
+    "score": 0.74,
+    "text": "4. How long discharge approval may take\nThe insurer must give final authorisation within three hours of the hospital's discharge request. The\npatient must not be made to wait to leave the hospital. If the delay goes beyond three hours and the\nhospital charges more because of it, the insurer must pay that extra amount from its own\nshareholders' funds.",
+    "used": false
+   }
+  ]
+ },
+ {
+  "question": "What happens to my cover if I pay the premium late?",
+  "status": "answered",
+  "answer": "If you pay the premium within the grace period, you remain covered and your earned credits, including bonuses and waiting periods, are protected. [2][3] If you fail to pay by the end of the grace period, the policy lapses and you would need a new policy with a new assessment and waiting periods. [2][3]",
+  "reason": "",
+  "best_score": 0.734,
+  "sources": [
+   {
+    "number": 1,
+    "doc": "01_Insurance_Fundamentals_and_Industry_Knowledge_Base.pdf",
+    "title": "Renewal, grace and lapse",
+    "page": 2,
+    "page_end": 2,
+    "score": 0.734,
+    "text": "15. Renewal, grace and lapse\nRenewal may continue coverage for a new period subject to product and regulatory rules. A grace period may\nallow delayed premium payment on defined terms. Lapse may follow non-payment. Continuity, revival and\nwaiting-period treatment are product-specific.",
+    "used": false
+   },
+   {
+    "number": 2,
+    "doc": "07_FAQs_and_Case_Studies.pdf",
+    "title": "What if I forget to renew my health policy on time?",
+    "page": 1,
+    "page_end": 1,
+    "score": 0.718,
+    "text": "4. What if I forget to renew my health policy on time?\nPay within the grace period, which is 15 days for monthly premium and 30 days for quarterly,\nhalf-yearly or yearly premium. If you renew within it, your earned credits are protected, including the\nbonus and time served on waiting periods. After the grace period the policy lapses. You would need a\nnew policy, with a new assessment of your health and new waiting periods.",
+    "used": true
+   },
+   {
+    "number": 3,
+    "doc": "05_Policy_Terms_and_Conditions.pdf",
+    "title": "Sample Health Plan: paying the premium and grace period",
+    "page": 3,
+    "page_end": 3,
+    "score": 0.701,
+    "text": "19. Sample Health Plan: paying the premium and grace period\nPremium can be paid monthly, every three months, every six months or once a year. The grace\nperiod is 15 days for monthly payment and 30 days for the others. If you pay by instalments during\nthe policy year, you stay covered in the grace period. If a claim is accepted, the remaining instalments\nfor that year are deducted from the claim amount. If you pay nothing by the end of the grace period,\nthe policy ends and waiting periods start again.",
+    "used": true
+   },
+   {
+    "number": 4,
+    "doc": "07_FAQs_and_Case_Studies.pdf",
+    "title": "Do I need my own policy if my employer covers me?",
+    "page": 1,
+    "page_end": 1,
+    "score": 0.694,
+    "text": "3. Do I need my own policy if my employer covers me?\nIt is wise to have one. Employer cover normally ends with the job, the amount may be small, and the\nemployer can change it each year. If you wait until retirement to buy your own policy, you will be\nolder, the premium will be higher and waiting periods will begin when you are most likely to need\ntreatment. A modest personal policy started early solves this.",
+    "used": false
+   }
+  ]
+ },
+ {
+  "question": "Can the insurer refuse my claim because I hid an illness?",
+  "status": "answered",
+  "answer": "Yes, the insurer can refuse your claim if you hid an illness. [2] If you leave out an important illness, the insurer may reject the claim, cancel the policy or refuse to renew it. [2] After 60 months of continuous cover, the insurer can no longer contest a claim for non-disclosure, except for established fraud. [2] If you did not declare an illness, it can lead to rejection of the claim. [4]",
+  "reason": "",
+  "best_score": 0.773,
+  "sources": [
+   {
+    "number": 1,
+    "doc": "07_FAQs_and_Case_Studies.pdf",
+    "title": "Case study: Farah's claim is refused for an old illness",
+    "page": 3,
+    "page_end": 3,
+    "score": 0.773,
+    "text": "15. Case study: Farah's claim is refused for an old illness\nFarah bought a policy and did not mention her thyroid disease. Two years later she was admitted for\na thyroid problem. The hospital records showed treatment from before the policy, and the claim was\nrejected for non-disclosure. If she had declared it, she would have had a waiting period but no\ndispute. If the same claim had come after 60 months of continuous cover, the insurer could have\ncontested it only for established fraud.",
+    "used": false
+   },
+   {
+    "number": 2,
+    "doc": "03_Underwriting_Manual.pdf",
+    "title": "What happens if you hide an illness",
+    "page": 2,
+    "page_end": 2,
+    "score": 0.772,
+    "text": "13. What happens if you hide an illness\nIf you leave out something important, the insurer may reject the claim, cancel the policy or refuse to\nrenew it. In health insurance there is a limit to this. After 60 months of continuous cover, called the\nmoratorium period, the insurer can no longer contest a policy or claim for non-disclosure or\nmisrepresentation. The only exception is established fraud. Months earned under an earlier policy\nthat was ported or migrated count towards the 60 months.",
+    "used": true
+   },
+   {
+    "number": 3,
+    "doc": "07_FAQs_and_Case_Studies.pdf",
+    "title": "Case study: Rohan's cashless request is refused",
+    "page": 3,
+    "page_end": 3,
+    "score": 0.755,
+    "text": "16. Case study: Rohan's cashless request is refused\nRohan's insurer refused cashless treatment for his fever because the first test reports did not show\nwhy he needed admission. He was treated and paid the bill of Rs 48,000. He then claimed\nreimbursement with the full test reports and the doctor's notes, and the insurer paid the eligible\namount. A refused cashless request is not the same as a refused claim.",
+    "used": false
+   },
+   {
+    "number": 4,
+    "doc": "05_Policy_Terms_and_Conditions.pdf",
+    "title": "Sample Health Plan: waiting period for existing illness",
+    "page": 2,
+    "page_end": 2,
+    "score": 0.707,
+    "text": "12. Sample Health Plan: waiting period for existing illness\nAn illness you had before buying the policy, and that you declared, is covered after 36 months of\ncontinuous cover. This includes direct complications of that illness. An illness that you had but did not\ndeclare can lead to rejection of the claim. If you port in from another insurer, the time already served\nthere is counted.",
+    "used": true
+   }
+  ]
+ },
+ {
+  "question": "Who won the cricket world cup in 2011?",
+  "status": "refused",
+  "answer": "I can't answer this. Nothing in the documents is close enough to your question.",
+  "reason": "weak_match",
+  "best_score": 0.448,
+  "sources": [
+   {
+    "number": 1,
+    "doc": "01_Insurance_Fundamentals_and_Industry_Knowledge_Base.pdf",
+    "title": "KNOWLEDGE BASE",
+    "page": 1,
+    "page_end": 1,
+    "score": 0.448,
+    "text": "KNOWLEDGE BASE\nIndia-focused RAG reference | Version 1.0 | August 2026",
+    "used": false
+   },
+   {
+    "number": 2,
+    "doc": "07_FAQs_and_Case_Studies.pdf",
+    "title": "Case study: Arjun's father and the co-payment",
+    "page": 2,
+    "page_end": 2,
+    "score": 0.445,
+    "text": "14. Case study: Arjun's father and the co-payment\nArjun's father joined the fictional Sample Health Plan at age 63. He is treated in a network hospital\nand the accepted claim is Rs 3 lakh. Because he joined at 61 or older, he has a 20 percent\nco-payment. He pays Rs 60,000 and the plan pays Rs 2,40,000. If he had joined at 58, he would\nhave paid no co-payment on this claim.",
+    "used": false
+   },
+   {
+    "number": 3,
+    "doc": "02_Health_Insurance_Knowledge_Base.pdf",
+    "title": "HEALTH INSURANCE KNOWLEDGE BASE",
+    "page": 1,
+    "page_end": 1,
+    "score": 0.445,
+    "text": "HEALTH INSURANCE KNOWLEDGE BASE\nIndia-focused RAG reference | Version 1.0 | August 2026",
+    "used": false
+   },
+   {
+    "number": 4,
+    "doc": "07_FAQs_and_Case_Studies.pdf",
+    "title": "Case study: the Iyer family uses restoration",
+    "page": 3,
+    "page_end": 3,
+    "score": 0.445,
+    "text": "17. Case study: the Iyer family uses restoration\nThe Iyer family has a Rs 5 lakh floater under the fictional Sample Health Plan, with no bonus. In June\nthe mother's surgery uses the full Rs 5 lakh. The plan restores Rs 5 lakh once. In September the son\nbreaks a leg and his bill of Rs 1.5 lakh is paid from the restored amount. In November the mother is\nadmitted again for the same illness. That claim is not paid, because the restored amount cannot be\nused for the same illness of the same person.",
+    "used": false
+   }
+  ]
+ },
+ {
+  "question": "What is the difference between a top-up and a super top-up?",
+  "status": "answered",
+  "answer": "A top-up pays only for claims that individually exceed the deductible, while a super top-up pays for the total amount that exceeds the deductible across all claims in the policy year. [1] In the example, a top-up would pay nothing for two Rs 4 lakh claims when the deductible is Rs 5 lakh, but a super top-up would pay Rs 3 lakh because the combined Rs 8 lakh is Rs 3 lakh above the deductible. [1]",
+  "reason": "",
+  "best_score": 0.783,
+  "sources": [
+   {
+    "number": 1,
+    "doc": "02_Products_Manual.pdf",
+    "title": "Top-up and super top-up compared",
+    "page": 1,
+    "page_end": 1,
+    "score": 0.783,
+    "text": "4. Top-up and super top-up compared\nBoth start paying only after a deductible is crossed. A top-up looks at each claim separately. A super\ntop-up adds up all claims in the policy year. Example with a deductible of Rs 5 lakh and two claims of\nRs 4 lakh in one year: a top-up pays nothing, because neither claim is above Rs 5 lakh. A super\ntop-up pays Rs 3 lakh, because the total of Rs 8 lakh is Rs 3 lakh above the deductible. A super\ntop-up is usually more useful for repeated hospital stays.",
+    "used": true
+   },
+   {
+    "number": 2,
+    "doc": "02_Health_Insurance_Knowledge_Base.pdf",
+    "title": "Common policy structures",
+    "page": 1,
+    "page_end": 1,
+    "score": 0.618,
+    "text": "2. Common policy structures\nIndividual policies cover one insured person. Family floaters provide a shared sum insured for covered family\nmembers. Group policies cover members of an eligible group. Top-up and super top-up products provide\nadditional protection above a deductible. Critical illness products commonly provide a defined lump-sum benefit\non diagnosis of covered illnesses, subject to wording.",
+    "used": false
+   },
+   {
+    "number": 3,
+    "doc": "02_Products_Manual.pdf",
+    "title": "Choosing a health sum insured",
+    "page": 3,
+    "page_end": 3,
+    "score": 0.556,
+    "text": "17. Choosing a health sum insured\nStart from the cost of a serious hospital stay in the city where you would be treated, not from the\npremium. A common approach is a base policy that covers most hospital stays, plus a super top-up\nfor rare, very large bills. Review the amount every two or three years, because treatment costs rise.\nWhen you increase the sum insured, waiting periods can apply again to the increased part only.",
+    "used": false
+   },
+   {
+    "number": 4,
+    "doc": "02_Health_Insurance_Knowledge_Base.pdf",
+    "title": "Deductibles",
+    "page": 3,
+    "page_end": 3,
+    "score": 0.556,
+    "text": "26. Deductibles\nA deductible is the amount or threshold borne before policy benefits become payable under the defined\nstructure. In top-up products, the deductible is central to claim calculation. The deductible should not be\nconfused with a reduction in the sum insured.",
+    "used": false
+   }
+  ]
+ },
+ {
+  "question": "Is it free to complain to the Insurance Ombudsman?",
+  "status": "answered",
+  "answer": "Yes, it is free to complain to the Insurance Ombudsman. [1]",
+  "reason": "",
+  "best_score": 0.815,
+  "sources": [
+   {
+    "number": 1,
+    "doc": "04_Claims_Manual.pdf",
+    "title": "Going to the Insurance Ombudsman",
+    "page": 3,
+    "page_end": 3,
+    "score": 0.815,
+    "text": "18. Going to the Insurance Ombudsman\nThe Ombudsman is free. You can go there if the insurer rejects your complaint, if you are not satisfied\nwith the reply, or if one month has passed without a reply. You must apply within one year of the\ninsurer's final reply. The Ombudsman can award up to Rs 50 lakh. You cannot use the Ombudsman if\nthe same matter is already before, or has been decided by, a court, consumer forum or arbitrator.",
+    "used": true
+   },
+   {
+    "number": 2,
+    "doc": "04_Claims_Manual.pdf",
+    "title": "Complaining to the insurer first",
+    "page": 3,
+    "page_end": 3,
+    "score": 0.75,
+    "text": "17. Complaining to the insurer first\nWrite to the insurer's grievance officer with your policy number, claim number, what went wrong and\nwhat you want. The insurer must acknowledge the complaint immediately and resolve it within 14\ndays. The reply must include the contact details of the Insurance Ombudsman in case you are not\nsatisfied. Keep proof of the date you complained, because the next step depends on it.",
+    "used": false
+   },
+   {
+    "number": 3,
+    "doc": "07_FAQs_and_Case_Studies.pdf",
+    "title": "Case study: Kabir goes to the Ombudsman",
+    "page": 3,
+    "page_end": 3,
+    "score": 0.718,
+    "text": "18. Case study: Kabir goes to the Ombudsman\nKabir's claim of Rs 90,000 was rejected. He complained to the insurer's grievance officer and\nreceived a reply on day 12 repeating the rejection. Four months later he applied to the Insurance\nOmbudsman, at no cost and without a lawyer. This was within the one year limit. The Ombudsman\nmade an award in his favour, and the insurer paid within the 30 days allowed.",
+    "used": false
+   },
+   {
+    "number": 4,
+    "doc": "05_Policy_Terms_and_Conditions.pdf",
+    "title": "Sample Health Plan: nominee and disputes",
+    "page": 4,
+    "page_end": 4,
+    "score": 0.671,
+    "text": "22. Sample Health Plan: nominee and disputes\nName a nominee when you buy the policy. You can change the nominee at any time. If the\npolicyholder dies, claim money due is paid to the nominee. Complaints go first to the insurer's\ngrievance officer, who must reply within 14 days, and then to the Insurance Ombudsman. The policy\nfollows Indian law and claims are paid in Indian rupees.",
+    "used": false
+   }
+  ]
+ },
+ {
+  "question": "How much does the sample plan pay for cataract surgery?",
+  "status": "answered",
+  "answer": "The sample plan pays up to Rs 40,000 for cataract surgery for each eye. [2]",
+  "reason": "",
+  "best_score": 0.736,
+  "sources": [
+   {
+    "number": 1,
+    "doc": "05_Policy_Terms_and_Conditions.pdf",
+    "title": "Sample Health Plan: about this document",
+    "page": 1,
+    "page_end": 1,
+    "score": 0.736,
+    "text": "1. Sample Health Plan: about this document\nThe Sample Health Plan is an imaginary indemnity health policy from an imaginary company called\nSample Insurer. It can be bought for one person or as a family floater for up to six members. The sum\ninsured options are Rs 5 lakh, Rs 10 lakh and Rs 25 lakh. The policy term is one year. All amounts\nbelow belong to this sample only.",
+    "used": false
+   },
+   {
+    "number": 2,
+    "doc": "05_Policy_Terms_and_Conditions.pdf",
+    "title": "Sample Health Plan: limits on certain treatments",
+    "page": 2,
+    "page_end": 2,
+    "score": 0.721,
+    "text": "8. Sample Health Plan: limits on certain treatments\n- Cataract: up to Rs 40,000 for each eye.\n- Knee replacement: up to Rs 1,80,000 for each knee.\n- Robotic surgery and other listed modern treatments: up to 50 percent of the sum insured.\n- Mental illness: hospital treatment is covered up to the sum insured, like any other illness.",
+    "used": true
+   },
+   {
+    "number": 3,
+    "doc": "07_FAQs_and_Case_Studies.pdf",
+    "title": "Case study: Meera chooses a costlier room",
+    "page": 2,
+    "page_end": 2,
+    "score": 0.671,
+    "text": "13. Case study: Meera chooses a costlier room\nMeera has the fictional Sample Health Plan with a sum insured of Rs 5 lakh, so her room limit is Rs\n5,000 a day. She takes a room at Rs 10,000 a day for 4 days. Linked charges, including the room,\ncome to Rs 1,60,000. Medicines and tests cost Rs 60,000. Because her limit is half the room price,\nthe plan pays 50 percent of the linked charges, which is Rs 80,000, plus the full Rs 60,000. The plan\npays Rs 1,40,000 and Meera pays Rs 80,000. In a room at Rs 5,000 a day, the plan would have paid\nnearly everything.",
+    "used": false
+   },
+   {
+    "number": 4,
+    "doc": "05_Policy_Terms_and_Conditions.pdf",
+    "title": "Sample Health Plan: choosing a costlier room",
+    "page": 1,
+    "page_end": 1,
+    "score": 0.664,
+    "text": "4. Sample Health Plan: choosing a costlier room\nIf you choose a room above your limit, the plan reduces the linked charges in the same proportion.\nLinked charges are room rent, doctor's fees, surgeon's fees, anaesthesia and operation theatre\ncharges. Medicines, implants and diagnostic tests are not reduced. Example: the limit is Rs 5,000 a\nday and you choose a room at Rs 8,000 a day. The plan pays 5,000 divided by 8,000, which is 62.5\npercent, of the linked charges.",
+    "used": false
+   }
+  ]
+ },
+ {
+  "question": "How much does a 10 lakh health policy cost for a 35 year old?",
+  "status": "refused",
+  "answer": "I can't answer this. The documents have related sections, but none of them answers your question.",
+  "reason": "not_covered",
+  "best_score": 0.697,
+  "sources": [
+   {
+    "number": 1,
+    "doc": "02_Products_Manual.pdf",
+    "title": "Individual health policy",
+    "page": 1,
+    "page_end": 1,
+    "score": 0.697,
+    "text": "1. Individual health policy\nAn individual policy gives one person a sum insured that nobody else can use. It suits people living\nalone and families in which one member has much higher health costs than the others. If each of\nthree family members has an individual policy of Rs 5 lakh, one member's large claim does not\nreduce the cover of the other two. The total premium is usually higher than for one shared policy.",
+    "used": false
+   },
+   {
+    "number": 2,
+    "doc": "07_FAQs_and_Case_Studies.pdf",
+    "title": "Case study: Meera chooses a costlier room",
+    "page": 2,
+    "page_end": 2,
+    "score": 0.69,
+    "text": "13. Case study: Meera chooses a costlier room\nMeera has the fictional Sample Health Plan with a sum insured of Rs 5 lakh, so her room limit is Rs\n5,000 a day. She takes a room at Rs 10,000 a day for 4 days. Linked charges, including the room,\ncome to Rs 1,60,000. Medicines and tests cost Rs 60,000. Because her limit is half the room price,\nthe plan pays 50 percent of the linked charges, which is Rs 80,000, plus the full Rs 60,000. The plan\npays Rs 1,40,000 and Meera pays Rs 80,000. In a room at Rs 5,000 a day, the plan would have paid\nnearly everything.",
+    "used": false
+   },
+   {
+    "number": 3,
+    "doc": "02_Products_Manual.pdf",
+    "title": "Family floater policy",
+    "page": 1,
+    "page_end": 1,
+    "score": 0.674,
+    "text": "2. Family floater policy\nA family floater is one sum insured shared by everyone named in the policy. With a Rs 10 lakh floater\nfor four people, any one person can use up to Rs 10 lakh, or several can share it in the same year.\nOnce it is used up, nobody has cover left until renewal, unless the policy restores the sum insured.\nThe premium is normally based on the age of the oldest member, so adding elderly parents to a\nyoung family's floater can raise the price sharply. A separate policy for parents is often better value.",
+    "used": false
+   },
+   {
+    "number": 4,
+    "doc": "02_Products_Manual.pdf",
+    "title": "Hospital cash policy",
+    "page": 1,
+    "page_end": 1,
+    "score": 0.669,
+    "text": "7. Hospital cash policy\nA hospital cash policy pays a fixed amount for each day in hospital, for example Rs 2,000 a day,\nwhatever the bill. It helps with costs a health policy does not pay, such as travel and an attendant.\nThere is usually a limit on the number of days in a year, and the first day may not be paid.",
+    "used": false
+   }
+  ]
+ }
+]

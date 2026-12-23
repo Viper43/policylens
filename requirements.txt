@@ -1,8 +1,17 @@
-python-dotenv
-langchain
+# The CPU build of PyTorch. Without this line, Linux hosts download several GB of graphics card files.
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+# Search
+faiss-cpu
+sentence-transformers
+langchain-text-splitters
 numpy
-pandas
-langchain_community
-langchain_groq
+pypdf
+# AI answers (Groq free plan)
+groq
+python-dotenv
+# Web service and web page
+fastapi
+uvicorn
 streamlit
-pinecone
+pypdfium2

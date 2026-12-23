@@ -66,3 +66,13 @@
 {"key": "f4af6adced3418fbf3b776181377fe32626aaa665a736373c3a583cd978280ae", "model": "openai/gpt-oss-20b", "reply": {"verdict": "correct", "reason": "The answer includes the main points of the known answer: cancel within the 30\u2011day free look period and file a written complaint to the insurer."}}
 {"key": "654d2fcecec1a83bbd0c7f6e2b315125745ed91adce2b49790c3f1a691b53888", "model": "openai/gpt-oss-20b", "reply": {"verdict": "correct", "reason": "The answer correctly states that the user is still within the grace period and that renewing protects credits, matching the known answer."}}
 {"key": "b9fae07df9fba7b348435ef983cc9cc6dd5ac24184c7fc5fe510599ceff98564", "model": "openai/gpt-oss-20b", "reply": {"verdict": "correct", "reason": "The answer correctly states that a small scratch may not be worth claiming because the cost of the claim (loss of no\u2011claim bonus) can outweigh the repair cost, matching the known answer."}}
+{"key": "d5b257376083231dba67ec3e1e1bb6d743d9eca2573951d8f4b6b043efd150b5", "model": "openai/gpt-oss-20b", "reply": {"order": ["I", "H", "C", "A", "B", "D", "E", "F", "G", "J"]}}
+{"key": "050a8eb89ad64861d3ed90a9d59198b930eb58378bd3901ed166ca67b2b6d255", "model": "openai/gpt-oss-20b", "reply": {"order": ["J", "A", "G", "C", "D", "E", "F", "B", "H", "I"]}}
+{"key": "5048c8505e216285cf189eccc5e268ab3e2fdebea781f3752373c3f45c4a7ff4", "model": "openai/gpt-oss-20b", "reply": {"order": ["B", "C", "A", "J", "H", "I", "E", "G", "D", "F"]}}
+{"key": "0c24c6f24b0c6ec0ca245e8436d7a8207841c692f55cb50b34790cc9bca86462", "model": "openai/gpt-oss-20b", "reply": {"order": ["A", "C", "D", "E", "G", "J", "B", "H", "I", "F"]}}
+{"key": "b59a62705067ff32528e1ffca777a083bb51ebdd2cfddcfafd10014e34a65bbc", "model": "openai/gpt-oss-20b", "reply": {"order": ["A", "B", "J", "D", "E", "H", "C", "F", "G", "I"]}}
+{"key": "f65ce1b14bb96b209b06e151fca5422fb6ddff0db173e9831eb5d9884f8c20a1", "model": "openai/gpt-oss-20b", "reply": {"order": ["B", "A", "D", "I", "E", "G", "F", "H", "J", "C"]}}
+{"key": "8060a3ba547bf9824d6bb67c66b81e397ed3e8a6410ded592d8d624dc2d074a8", "model": "openai/gpt-oss-20b", "reply": {"order": ["A", "D", "B", "C", "E", "F", "G", "H", "I", "J"]}}
+{"key": "cc1a63ad9aa5e8814ef80e173b33276ac6345c61671b346c0af1d043b6cd1efd", "model": "openai/gpt-oss-20b", "reply": {"order": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J"]}}
+{"key": "c755891dd3ba165a15554aa27ba43f63919929da5fb8de5bbdd69a002ad29dd2", "model": "openai/gpt-oss-20b", "reply": {"order": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J"]}}
+{"key": "c50b756b5ddbfa608d93534d453c8d9995d7dd5f2dcac522a096097b7a0998c2", "model": "openai/gpt-oss-20b", "reply": {"order": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J"]}}

@@ -1,3 +1,6 @@
+# The CPU build of PyTorch. Without this line, Linux hosts download several GB of graphics card files.
+--extra-index-url https://download.pytorch.org/whl/cpu
+
 # Search
 faiss-cpu
 sentence-transformers

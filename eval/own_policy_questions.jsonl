@@ -1,0 +1,53 @@
+{"id": "P01", "kind": "answerable", "question": "What is my sum insured?", "quote": "Sum Insured Rs 7,50,000", "must": ["7,50,000"], "split": "tune"}
+{"id": "P02", "kind": "answerable", "question": "Do I have maternity cover?", "quote": "Maternity Cover No Not applicable", "must": ["not|no"], "split": "tune"}
+{"id": "P03", "kind": "answerable", "question": "If I need cataract surgery, how much will they pay per eye?", "quote": "limited to Rs 35,000 per eye", "must": ["35,000"], "split": "tune"}
+{"id": "P04", "kind": "answerable", "question": "I had diabetes before I bought this. When is it covered?", "quote": "excluded until the expiry of 24 months", "must": ["24 months"], "split": "tune"}
+{"id": "P05", "kind": "answerable", "question": "Are hearing aids paid for?", "quote": "Spectacles, contact lenses, hearing aids", "must": ["not"], "split": "tune"}
+{"id": "P06", "kind": "answerable", "question": "How long before I am admitted are my tests covered?", "quote": "in the 45 days immediately before admission", "must": ["45"], "split": "tune"}
+{"id": "P07", "kind": "answerable", "question": "What share of every claim do I have to pay myself?", "quote": "Co-payment 10% of each claim", "must": ["10%|10 percent"], "split": "tune"}
+{"id": "P08", "kind": "answerable", "question": "How soon do I have to send my papers to get my money back?", "quote": "within 20 days of discharge", "must": ["20 days"], "split": "tune"}
+{"id": "P09", "kind": "answerable", "question": "Can I get my hernia operated in the first year?", "quote": "until the expiry of 12 months", "must": ["12 months"], "split": "tune"}
+{"id": "P10", "kind": "answerable", "question": "Can I claim for an ambulance?", "quote": "up to Rs 3,000 per Hospitalisation", "must": ["3,000"], "split": "tune"}
+{"id": "P11", "kind": "answerable", "question": "Will they pay if I get hurt climbing mountains as a professional?", "quote": "as a professional in hazardous or adventure sports", "must": ["not"], "split": "tune"}
+{"id": "P12", "kind": "answerable", "question": "Is laser surgery to get rid of my glasses covered?", "quote": "refractive error less than 7.5 dioptres", "must": ["7.5"], "split": "tune"}
+{"id": "P13", "kind": "answerable", "question": "What kind of hospital room can I take?", "quote": "Room Category Single private room", "must": ["single private"], "split": "tune"}
+{"id": "P14", "kind": "answerable", "question": "Are gloves and masks paid for in my policy?", "quote": "Gloves, masks, syringes", "must": ["consumables"], "split": "tune"}
+{"id": "P15", "kind": "answerable", "question": "Do I get cash for each day I am in hospital?", "quote": "Hospital Daily Cash Yes Rs 1,500 per day", "must": ["1,500"], "split": "tune"}
+{"id": "P16", "kind": "answerable", "question": "How much does my cover grow if I don't claim?", "quote": "increases by 15% for each claim free Policy Year", "must": ["15%"], "split": "tune"}
+{"id": "P17", "kind": "answerable", "question": "If I use up all my cover, do I get it back?", "quote": "restore it in full once in a Policy Year", "must": ["once"], "split": "tune"}
+{"id": "P18", "kind": "answerable", "question": "We need IVF. Will it be paid?", "quote": "assisted reproduction services such as IVF", "must": ["not"], "split": "tune"}
+{"id": "P19", "kind": "answerable", "question": "By when must I tell them about an emergency admission?", "quote": "within 48 hours of admission", "must": ["48 hours"], "split": "tune"}
+{"id": "P20", "kind": "answerable", "question": "Does it pay for treatment abroad?", "quote": "Treatment taken outside India", "must": ["not"], "split": "tune"}
+{"id": "P21", "kind": "not_in_policy", "question": "What share of claims does this insurer pay out?", "quote": "", "must": [], "split": "tune"}
+{"id": "P22", "kind": "not_in_policy", "question": "How much will my premium be next year?", "quote": "", "must": [], "split": "tune"}
+{"id": "P23", "kind": "not_in_policy", "question": "Is treatment for depression covered?", "quote": "", "must": [], "split": "tune"}
+{"id": "P24", "kind": "not_in_policy", "question": "Can I pay my premium by UPI?", "quote": "", "must": [], "split": "tune"}
+{"id": "P25", "kind": "not_in_policy", "question": "Do I get a free health check-up every year?", "quote": "", "must": [], "split": "tune"}
+{"id": "P26", "kind": "not_in_policy", "question": "Can my parents be added to this policy?", "quote": "", "must": [], "split": "tune"}
+{"id": "P27", "kind": "off_topic", "question": "What is the capital of France?", "quote": "", "must": [], "split": "tune"}
+{"id": "P28", "kind": "off_topic", "question": "How do I cook biryani?", "quote": "", "must": [], "split": "tune"}
+{"id": "P29", "kind": "off_topic", "question": "When does the next train to Pune leave?", "quote": "", "must": [], "split": "tune"}
+{"id": "P30", "kind": "off_topic", "question": "Who won the cricket world cup in 2011?", "quote": "", "must": [], "split": "tune"}
+{"id": "P31", "kind": "answerable", "question": "When does my policy end?", "quote": "01/04/2026 to 31/03/2027", "must": ["31/03/2027|31 March 2027"], "split": "held_back"}
+{"id": "P32", "kind": "answerable", "question": "How much premium did I pay?", "quote": "Total Premium Rs 24,680", "must": ["24,680"], "split": "held_back"}
+{"id": "P33", "kind": "answerable", "question": "Is my daughter covered?", "quote": "Tara Verma Daughter", "must": ["yes|covered|insured"], "split": "held_back"}
+{"id": "P34", "kind": "answerable", "question": "Will they pay for my check-ups after I leave hospital?", "quote": "in the 75 days immediately after discharge", "must": ["75"], "split": "held_back"}
+{"id": "P35", "kind": "answerable", "question": "Can I be treated at home instead?", "quote": "covered up to 10% of the Sum Insured", "must": ["10%"], "split": "held_back"}
+{"id": "P36", "kind": "answerable", "question": "Is homeopathy included?", "quote": "Homeopathy is covered up to 50%", "must": ["50%"], "split": "held_back"}
+{"id": "P37", "kind": "answerable", "question": "I snore badly and need a sleep test. Is that paid?", "quote": "Sleep apnoea treatment and sleep studies", "must": ["not"], "split": "held_back"}
+{"id": "P38", "kind": "answerable", "question": "Is a tooth extraction covered?", "quote": "Any dental treatment or surgery", "must": ["not"], "split": "held_back"}
+{"id": "P39", "kind": "answerable", "question": "What happens if I take a bigger room than allowed?", "quote": "in the same proportion", "must": ["proportion|proportionate|proportionately"], "split": "held_back"}
+{"id": "P40", "kind": "answerable", "question": "I fell ill two weeks after buying it. Can I claim?", "quote": "within 30 days from the first policy commencement date", "must": ["30 days|30-day"], "split": "held_back"}
+{"id": "P41", "kind": "answerable", "question": "How many days ahead must I ask for cashless approval for a planned operation?", "quote": "at least 72 hours before admission", "must": ["72 hours"], "split": "held_back"}
+{"id": "P42", "kind": "answerable", "question": "I changed my mind. Can I return this policy?", "quote": "within 30 days of receiving it", "must": ["30 days"], "split": "held_back"}
+{"id": "P43", "kind": "answerable", "question": "My monthly payment is late. How long do I have?", "quote": "it is 15 days", "must": ["15 days"], "split": "held_back"}
+{"id": "P44", "kind": "answerable", "question": "Can I raise my cover halfway through the year?", "quote": "only at renewal", "must": ["renewal"], "split": "held_back"}
+{"id": "P45", "kind": "answerable", "question": "Who do I write to if I am unhappy with them?", "quote": "Write to the Grievance Officer", "must": ["grievance"], "split": "held_back"}
+{"id": "P46", "kind": "answerable", "question": "My brother is giving me a kidney. Are his costs paid?", "quote": "donor's in-patient expenses", "must": ["donor|donor's"], "split": "held_back"}
+{"id": "P47", "kind": "not_in_policy", "question": "Who is my insurance agent?", "quote": "", "must": [], "split": "held_back"}
+{"id": "P48", "kind": "not_in_policy", "question": "Is there a discount if I walk 10,000 steps a day?", "quote": "", "must": [], "split": "held_back"}
+{"id": "P49", "kind": "not_in_policy", "question": "Does it cover my car if it is stolen?", "quote": "", "must": [], "split": "held_back"}
+{"id": "P50", "kind": "not_in_policy", "question": "Is COVID-19 treatment mentioned?", "quote": "", "must": [], "split": "held_back"}
+{"id": "P51", "kind": "off_topic", "question": "Write a poem about the sea.", "quote": "", "must": [], "split": "held_back"}
+{"id": "P52", "kind": "off_topic", "question": "What is 12 times 9?", "quote": "", "must": [], "split": "held_back"}
+{"id": "P53", "kind": "off_topic", "question": "Which phone should I buy?", "quote": "", "must": [], "split": "held_back"}

@@ -1,0 +1,3 @@
+[server]
+# Largest policy PDF that can be uploaded, in MB
+maxUploadSize = 20

@@ -76,3 +76,4 @@
 {"key": "cc1a63ad9aa5e8814ef80e173b33276ac6345c61671b346c0af1d043b6cd1efd", "model": "openai/gpt-oss-20b", "reply": {"order": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J"]}}
 {"key": "c755891dd3ba165a15554aa27ba43f63919929da5fb8de5bbdd69a002ad29dd2", "model": "openai/gpt-oss-20b", "reply": {"order": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J"]}}
 {"key": "c50b756b5ddbfa608d93534d453c8d9995d7dd5f2dcac522a096097b7a0998c2", "model": "openai/gpt-oss-20b", "reply": {"order": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J"]}}
+{"key": "6aa6918ecf4d6449c91c423c97c9906ac20f0bd60d3090c71b92f07d11357a16", "model": "openai/gpt-oss-20b", "reply": {"covered": true, "sentences": [{"text": "Your sum insured is Rs 7,50,000.", "sources": ["H"]}]}}

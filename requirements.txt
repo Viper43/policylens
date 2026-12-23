@@ -6,3 +6,5 @@ langchain_community
 langchain_groq
 streamlit
 pinecone
+pypdf
+langchain_text_splitters
